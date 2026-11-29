@@ -1,6 +1,6 @@
 {
   "ticker": "TSLA",
-  "fetchedAt": "2026-11-22T15:17:35.164172Z",
+  "fetchedAt": "2026-11-29T15:32:48.508040Z",
   "people": [
     {
       "qid": "Q317521",
@@ -14,27 +14,27 @@
         "birthPlace": "Pretoria",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Elon%20Musk%20%2854816836217%29%20%28cropped%202%29%20%28b%29.jpg",
         "occupations": [
+          "philanthropist",
           "programmer",
           "financier",
-          "investor",
-          "philanthropist",
           "technology entrepreneur",
           "dub actor",
-          "entrepreneur",
+          "investor",
           "civil servant",
-          "engineer",
-          "politician"
+          "entrepreneur",
+          "politician",
+          "engineer"
         ],
         "education": [
           "Smith School of Business",
           "Bryanston High School",
           "Waterkloof House Preparatory School",
           "Pretoria Boys High School",
-          "University of Pennsylvania",
           "Queen's University",
           "The Wharton School",
-          "Stanford University",
-          "University of Pretoria"
+          "University of Pennsylvania",
+          "University of Pretoria",
+          "Stanford University"
         ],
         "employers": [
           {
@@ -48,11 +48,6 @@
             "end": null
           },
           {
-            "company": "The Boring Company",
-            "start": "2016-12-17",
-            "end": null
-          },
-          {
             "company": "SolarCity",
             "start": null,
             "end": null
@@ -63,8 +58,13 @@
             "end": "2019-01-01"
           },
           {
-            "company": "PayPal",
-            "start": "1998-12-01",
+            "company": "The Boring Company",
+            "start": "2016-12-17",
+            "end": null
+          },
+          {
+            "company": "Tesla",
+            "start": "2004-04-23",
             "end": null
           },
           {
@@ -73,8 +73,8 @@
             "end": null
           },
           {
-            "company": "Tesla",
-            "start": "2004-04-23",
+            "company": "PayPal",
+            "start": "1998-12-01",
             "end": null
           }
         ],
@@ -145,6 +145,11 @@
             "end": "1996-01-01"
           },
           {
+            "company": "Telstra",
+            "start": "2017-01-01",
+            "end": null
+          },
+          {
             "company": "Juniper Networks",
             "start": "2007-08-01",
             "end": "2016-08-01"
@@ -153,11 +158,6 @@
             "company": "Echelon Corporation",
             "start": "2008-01-01",
             "end": "2013-01-01"
-          },
-          {
-            "company": "Telstra",
-            "start": "2017-01-01",
-            "end": null
           },
           {
             "company": "Tesla",
@@ -223,9 +223,9 @@
           "venture capitalist"
         ],
         "education": [
-          "University of California, Los Angeles",
           "Stanford Law School",
-          "Stanford Graduate School of Business"
+          "Stanford Graduate School of Business",
+          "University of California, Los Angeles"
         ],
         "employers": [],
         "positions": [
@@ -341,6 +341,11 @@
             "end": "1996-01-01"
           },
           {
+            "company": "Telstra",
+            "start": "2017-01-01",
+            "end": null
+          },
+          {
             "company": "Juniper Networks",
             "start": "2007-08-01",
             "end": "2016-08-01"
@@ -349,11 +354,6 @@
             "company": "Echelon Corporation",
             "start": "2008-01-01",
             "end": "2013-01-01"
-          },
-          {
-            "company": "Telstra",
-            "start": "2017-01-01",
-            "end": null
           },
           {
             "company": "Tesla",
@@ -457,27 +457,27 @@
         "birthPlace": "Pretoria",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Elon%20Musk%20%2854816836217%29%20%28cropped%202%29%20%28b%29.jpg",
         "occupations": [
+          "philanthropist",
           "programmer",
           "financier",
-          "investor",
-          "philanthropist",
           "technology entrepreneur",
           "dub actor",
-          "entrepreneur",
+          "investor",
           "civil servant",
-          "engineer",
-          "politician"
+          "entrepreneur",
+          "politician",
+          "engineer"
         ],
         "education": [
           "Smith School of Business",
           "Bryanston High School",
           "Waterkloof House Preparatory School",
           "Pretoria Boys High School",
-          "University of Pennsylvania",
           "Queen's University",
           "The Wharton School",
-          "Stanford University",
-          "University of Pretoria"
+          "University of Pennsylvania",
+          "University of Pretoria",
+          "Stanford University"
         ],
         "employers": [
           {
@@ -491,11 +491,6 @@
             "end": null
           },
           {
-            "company": "The Boring Company",
-            "start": "2016-12-17",
-            "end": null
-          },
-          {
             "company": "SolarCity",
             "start": null,
             "end": null
@@ -506,8 +501,13 @@
             "end": "2019-01-01"
           },
           {
-            "company": "PayPal",
-            "start": "1998-12-01",
+            "company": "The Boring Company",
+            "start": "2016-12-17",
+            "end": null
+          },
+          {
+            "company": "Tesla",
+            "start": "2004-04-23",
             "end": null
           },
           {
@@ -516,8 +516,8 @@
             "end": null
           },
           {
-            "company": "Tesla",
-            "start": "2004-04-23",
+            "company": "PayPal",
+            "start": "1998-12-01",
             "end": null
           }
         ],
@@ -575,9 +575,9 @@
         "occupations": [
           "aircraft pilot",
           "entrepreneur",
-          "computer scientist",
           "businessperson",
-          "actor"
+          "actor",
+          "computer scientist"
         ],
         "education": [
           "University of Chicago",
@@ -703,9 +703,9 @@
         "birthPlace": "Wimbledon",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/James%20Murdoch%202008-%20NRKbeta%20%28cropped%29.jpg",
         "occupations": [
-          "publisher",
           "karateka",
-          "businessperson"
+          "businessperson",
+          "publisher"
         ],
         "education": [
           "Horace Mann School",

@@ -1,6 +1,6 @@
 {
   "ticker": "UBER",
-  "fetchedAt": "2026-11-22T15:17:35.165626Z",
+  "fetchedAt": "2026-11-29T15:32:48.510067Z",
   "people": [
     {
       "qid": "Q5221979",
@@ -14,8 +14,8 @@
         "birthPlace": "Tehran",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/CEO%20of%20Uber%20Technologies%20Dara%20Khosrowshahi%20in%20New%20York%20-%202019%20%28cropped%29.jpg",
         "occupations": [
-          "businessperson",
-          "entrepreneur"
+          "entrepreneur",
+          "businessperson"
         ],
         "education": [
           "Brown University",
@@ -193,9 +193,9 @@
           "lawyer"
         ],
         "education": [
+          "Harvard University",
           "Stanford Law School",
-          "Bellarmine College Preparatory",
-          "Harvard University"
+          "Bellarmine College Preparatory"
         ],
         "employers": [],
         "positions": [
@@ -266,7 +266,7 @@
       "career": {
         "qid": "Q6192865",
         "name": "Jill Hazelbaker",
-        "dateOfBirth": "1985-01-01",
+        "dateOfBirth": "1981-01-01",
         "birthPlace": "Salem",
         "image": null,
         "occupations": [
@@ -277,13 +277,13 @@
         ],
         "employers": [
           {
-            "company": "Uber",
-            "start": "2015-01-01",
+            "company": "Google",
+            "start": null,
             "end": null
           },
           {
-            "company": "Google",
-            "start": null,
+            "company": "Uber",
+            "start": "2015-01-01",
             "end": null
           }
         ],
@@ -302,8 +302,8 @@
         "birthPlace": "Tehran",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/CEO%20of%20Uber%20Technologies%20Dara%20Khosrowshahi%20in%20New%20York%20-%202019%20%28cropped%29.jpg",
         "occupations": [
-          "businessperson",
-          "entrepreneur"
+          "entrepreneur",
+          "businessperson"
         ],
         "education": [
           "Brown University",
@@ -346,15 +346,15 @@
         "birthPlace": "Antioch",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/John%20Thain%20briefing.jpg",
         "occupations": [
-          "investment banker",
-          "entrepreneur"
+          "entrepreneur",
+          "investment banker"
         ],
         "education": [
           "Antioch Community High School",
           "Howard University",
+          "Massachusetts Institute of Technology",
           "Harvard Business School",
           "Yale University",
-          "Massachusetts Institute of Technology",
           "Harvard University"
         ],
         "employers": [
@@ -383,10 +383,10 @@
           "business executive"
         ],
         "education": [
+          "Columbia University",
           "Fu Foundation School of Engineering and Applied Science",
           "Cathedral High School",
-          "New York University Tandon School of Engineering",
-          "Columbia University"
+          "New York University Tandon School of Engineering"
         ],
         "employers": [
           {

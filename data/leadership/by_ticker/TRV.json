@@ -1,6 +1,6 @@
 {
   "ticker": "TRV",
-  "fetchedAt": "2026-11-22T15:17:35.163701Z",
+  "fetchedAt": "2026-11-29T15:32:48.507563Z",
   "people": [
     {
       "qid": "Q1405941",
@@ -14,11 +14,11 @@
         "birthPlace": "New York City",
         "image": null,
         "occupations": [
+          "businessperson",
           "insurance executive",
           "business executive",
-          "chief executive officer",
           "entrepreneur",
-          "businessperson"
+          "chief executive officer"
         ],
         "education": [
           "University of Pennsylvania",
@@ -124,8 +124,8 @@
           "businessperson"
         ],
         "education": [
-          "Williams College",
-          "Columbia University"
+          "Columbia University",
+          "Williams College"
         ],
         "employers": [],
         "positions": []
@@ -210,8 +210,8 @@
           "lawyer"
         ],
         "education": [
-          "Yale University",
-          "University of Pennsylvania"
+          "University of Pennsylvania",
+          "Yale University"
         ],
         "employers": [],
         "positions": []
@@ -279,8 +279,8 @@
         "birthPlace": "United States",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Alan%20Schnitzer.png",
         "occupations": [
-          "lawyer",
-          "chairperson"
+          "chairperson",
+          "lawyer"
         ],
         "education": [
           "The Wharton School",

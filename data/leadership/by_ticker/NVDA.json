@@ -1,7 +1,50 @@
 {
   "ticker": "NVDA",
-  "fetchedAt": "2026-11-22T15:17:35.145570Z",
+  "fetchedAt": "2026-11-29T15:32:48.481564Z",
   "people": [
+    {
+      "qid": "Q305177",
+      "name": "Jensen Huang",
+      "role_at_company": "Chief Executive Officer",
+      "source_field": "executives",
+      "career": {
+        "qid": "Q305177",
+        "name": "Jensen Huang",
+        "dateOfBirth": "1963-02-17",
+        "birthPlace": "Taipei",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Jensen%20Huang%20Stanford%202026-04-30%20010%20%28cropped%29.jpg",
+        "occupations": [
+          "founder",
+          "manager",
+          "electrical engineer",
+          "entrepreneur",
+          "chief executive officer",
+          "computer scientist"
+        ],
+        "education": [
+          "Ruamrudee International School",
+          "Oneida Baptist Institute",
+          "Aloha High School",
+          "Oregon State University",
+          "Stanford University"
+        ],
+        "employers": [],
+        "positions": [
+          {
+            "title": "chief executive officer",
+            "company": null,
+            "start": "2026-11-23",
+            "end": null
+          },
+          {
+            "title": "chief executive officer",
+            "company": null,
+            "start": "1993-04-05",
+            "end": "2026-11-12"
+          }
+        ]
+      }
+    },
     {
       "qid": "Q124911295",
       "name": "A. Brooke Seawell",
@@ -232,8 +275,8 @@
         "occupations": [
           "biophysicist",
           "military flight engineer",
-          "engineer",
-          "university teacher"
+          "university teacher",
+          "engineer"
         ],
         "education": [
           "California Institute of Technology",
@@ -241,12 +284,12 @@
         ],
         "employers": [
           {
-            "company": "California Institute of Technology",
+            "company": "Stanford University",
             "start": null,
             "end": null
           },
           {
-            "company": "Stanford University",
+            "company": "California Institute of Technology",
             "start": null,
             "end": null
           }
@@ -257,6 +300,92 @@
             "company": null,
             "start": "2020-01-01",
             "end": null
+          }
+        ]
+      }
+    },
+    {
+      "qid": "Q305177",
+      "name": "Jensen Huang",
+      "role_at_company": "Board Member",
+      "source_field": "board",
+      "career": {
+        "qid": "Q305177",
+        "name": "Jensen Huang",
+        "dateOfBirth": "1963-02-17",
+        "birthPlace": "Taipei",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Jensen%20Huang%20Stanford%202026-04-30%20010%20%28cropped%29.jpg",
+        "occupations": [
+          "founder",
+          "manager",
+          "electrical engineer",
+          "entrepreneur",
+          "chief executive officer",
+          "computer scientist"
+        ],
+        "education": [
+          "Ruamrudee International School",
+          "Oneida Baptist Institute",
+          "Aloha High School",
+          "Oregon State University",
+          "Stanford University"
+        ],
+        "employers": [],
+        "positions": [
+          {
+            "title": "chief executive officer",
+            "company": null,
+            "start": "2026-11-23",
+            "end": null
+          },
+          {
+            "title": "chief executive officer",
+            "company": null,
+            "start": "1993-04-05",
+            "end": "2026-11-12"
+          }
+        ]
+      }
+    },
+    {
+      "qid": "Q305177",
+      "name": "Jensen Huang",
+      "role_at_company": "Founder",
+      "source_field": "founders",
+      "career": {
+        "qid": "Q305177",
+        "name": "Jensen Huang",
+        "dateOfBirth": "1963-02-17",
+        "birthPlace": "Taipei",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Jensen%20Huang%20Stanford%202026-04-30%20010%20%28cropped%29.jpg",
+        "occupations": [
+          "founder",
+          "manager",
+          "electrical engineer",
+          "entrepreneur",
+          "chief executive officer",
+          "computer scientist"
+        ],
+        "education": [
+          "Ruamrudee International School",
+          "Oneida Baptist Institute",
+          "Aloha High School",
+          "Oregon State University",
+          "Stanford University"
+        ],
+        "employers": [],
+        "positions": [
+          {
+            "title": "chief executive officer",
+            "company": null,
+            "start": "2026-11-23",
+            "end": null
+          },
+          {
+            "title": "chief executive officer",
+            "company": null,
+            "start": "1993-04-05",
+            "end": "2026-11-12"
           }
         ]
       }
