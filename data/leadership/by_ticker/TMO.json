@@ -1,6 +1,6 @@
 {
   "ticker": "TMO",
-  "fetchedAt": "2026-11-29T15:32:48.506697Z",
+  "fetchedAt": "2026-12-06T15:43:48.343643Z",
   "people": [
     {
       "qid": "Q114890303",
@@ -37,13 +37,13 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "businessperson",
-          "director"
+          "director",
+          "businessperson"
         ],
         "education": [
+          "Massachusetts Institute of Technology",
           "Northwestern University",
-          "MIT Sloan School of Management",
-          "Massachusetts Institute of Technology"
+          "MIT Sloan School of Management"
         ],
         "employers": [],
         "positions": []
@@ -96,7 +96,7 @@
       "career": {
         "qid": "Q56222987",
         "name": "R. Alexandra Keith",
-        "dateOfBirth": "1965-01-01",
+        "dateOfBirth": "1968-01-01",
         "birthPlace": null,
         "image": null,
         "occupations": [
@@ -185,8 +185,8 @@
         "birthPlace": null,
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Lars-rebien-s%C3%B8rensen.jpg",
         "occupations": [
-          "manager",
-          "businessperson"
+          "businessperson",
+          "manager"
         ],
         "education": [
           "Royal Veterinary and Agricultural University",
@@ -259,12 +259,12 @@
         ],
         "employers": [
           {
-            "company": "Columbia University",
+            "company": "University of Pretoria",
             "start": null,
             "end": null
           },
           {
-            "company": "University of Pretoria",
+            "company": "Columbia University",
             "start": null,
             "end": null
           },

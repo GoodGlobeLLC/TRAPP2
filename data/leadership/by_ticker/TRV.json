@@ -1,6 +1,6 @@
 {
   "ticker": "TRV",
-  "fetchedAt": "2026-11-29T15:32:48.507563Z",
+  "fetchedAt": "2026-12-06T15:43:48.343895Z",
   "people": [
     {
       "qid": "Q1405941",
@@ -14,11 +14,11 @@
         "birthPlace": "New York City",
         "image": null,
         "occupations": [
-          "businessperson",
           "insurance executive",
           "business executive",
+          "chief executive officer",
           "entrepreneur",
-          "chief executive officer"
+          "businessperson"
         ],
         "education": [
           "University of Pennsylvania",
@@ -124,8 +124,8 @@
           "businessperson"
         ],
         "education": [
-          "Columbia University",
-          "Williams College"
+          "Williams College",
+          "Columbia University"
         ],
         "employers": [],
         "positions": []
@@ -206,12 +206,12 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "businessperson",
-          "lawyer"
+          "lawyer",
+          "businessperson"
         ],
         "education": [
-          "University of Pennsylvania",
-          "Yale University"
+          "Yale University",
+          "University of Pennsylvania"
         ],
         "employers": [],
         "positions": []
@@ -279,8 +279,8 @@
         "birthPlace": "United States",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Alan%20Schnitzer.png",
         "occupations": [
-          "chairperson",
-          "lawyer"
+          "lawyer",
+          "chairperson"
         ],
         "education": [
           "The Wharton School",
@@ -299,7 +299,7 @@
         "qid": "Q5126682",
         "name": "Clarence Otis, Jr.",
         "dateOfBirth": "1956-04-11",
-        "birthPlace": null,
+        "birthPlace": "Vicksburg",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Clarence%20Otis%20Jr.png",
         "occupations": [
           "businessperson"

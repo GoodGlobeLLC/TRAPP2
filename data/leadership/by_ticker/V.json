@@ -1,6 +1,6 @@
 {
   "ticker": "V",
-  "fetchedAt": "2026-11-29T15:32:48.513468Z",
+  "fetchedAt": "2026-12-06T15:43:48.345793Z",
   "people": [
     {
       "qid": "Q114837486",
@@ -17,6 +17,11 @@
         "education": [],
         "employers": [
           {
+            "company": "Visa Inc.",
+            "start": "2013-05-01",
+            "end": null
+          },
+          {
             "company": "McKinsey & Company",
             "start": "1997-01-01",
             "end": "2005-01-01"
@@ -25,11 +30,6 @@
             "company": "JPMorgan Chase",
             "start": "2005-01-01",
             "end": "2013-01-01"
-          },
-          {
-            "company": "Visa Inc.",
-            "start": "2013-05-01",
-            "end": null
           }
         ],
         "positions": [
@@ -57,7 +57,7 @@
         "qid": "Q104784751",
         "name": "Alfred F. Kelly Jr.",
         "dateOfBirth": null,
-        "birthPlace": null,
+        "birthPlace": "Bronxville",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Alfred%20F.%20Kelly%20Jr.%20at%20the%202023%20US-Canada%20Summit%20%2852806435722%29%20%28cropped%29.jpg",
         "occupations": [
           "business executive",
@@ -89,7 +89,7 @@
       "career": {
         "qid": "Q19663069",
         "name": "John F. Lundgren",
-        "dateOfBirth": null,
+        "dateOfBirth": "1951-09-01",
         "birthPlace": null,
         "image": null,
         "occupations": [],
@@ -137,7 +137,7 @@
         "qid": "Q104784751",
         "name": "Alfred F. Kelly Jr.",
         "dateOfBirth": null,
-        "birthPlace": null,
+        "birthPlace": "Bronxville",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Alfred%20F.%20Kelly%20Jr.%20at%20the%202023%20US-Canada%20Summit%20%2852806435722%29%20%28cropped%29.jpg",
         "occupations": [
           "business executive",
@@ -222,17 +222,12 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "manager",
           "accountant",
+          "manager",
           "business executive"
         ],
         "education": [],
         "employers": [
-          {
-            "company": "Dick's Sporting Goods",
-            "start": "2015-08-01",
-            "end": "2016-08-01"
-          },
           {
             "company": "Gap Inc.",
             "start": "2017-01-01",
@@ -252,6 +247,11 @@
             "company": "Procter & Gamble",
             "start": "1994-01-01",
             "end": "2013-01-01"
+          },
+          {
+            "company": "Dick's Sporting Goods",
+            "start": "2015-08-01",
+            "end": "2016-08-01"
           }
         ],
         "positions": [
@@ -276,9 +276,9 @@
         "birthPlace": "Barcelona",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ramon%20Laguarta.jpg",
         "occupations": [
+          "chairperson",
           "businessperson",
-          "chief executive officer",
-          "chairperson"
+          "chief executive officer"
         ],
         "education": [
           "Thunderbird School of Global Management",
@@ -321,7 +321,7 @@
       "career": {
         "qid": "Q19663069",
         "name": "John F. Lundgren",
-        "dateOfBirth": null,
+        "dateOfBirth": "1951-09-01",
         "birthPlace": null,
         "image": null,
         "occupations": [],
@@ -602,6 +602,11 @@
         "education": [],
         "employers": [
           {
+            "company": "Visa Inc.",
+            "start": "2013-05-01",
+            "end": null
+          },
+          {
             "company": "McKinsey & Company",
             "start": "1997-01-01",
             "end": "2005-01-01"
@@ -610,11 +615,6 @@
             "company": "JPMorgan Chase",
             "start": "2005-01-01",
             "end": "2013-01-01"
-          },
-          {
-            "company": "Visa Inc.",
-            "start": "2013-05-01",
-            "end": null
           }
         ],
         "positions": [
