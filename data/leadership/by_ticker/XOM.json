@@ -1,6 +1,6 @@
 {
   "ticker": "XOM",
-  "fetchedAt": "2026-12-06T15:43:48.347709Z",
+  "fetchedAt": "2026-12-13T21:24:21.762477Z",
   "people": [
     {
       "qid": "Q28018191",
@@ -59,9 +59,9 @@
           "businessperson"
         ],
         "education": [
-          "Harvard Business School",
-          "Georgetown University",
           "Clark University",
+          "Georgetown University",
+          "Harvard Business School",
           "Harvard University"
         ],
         "employers": [
@@ -99,15 +99,15 @@
         "birthPlace": "Philadelphia",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Kenneth%20C.%20Frazier.jpg",
         "occupations": [
-          "business executive",
           "businessperson",
+          "business executive",
           "lawyer"
         ],
         "education": [
-          "Pennsylvania State University",
-          "Harvard Law School",
           "Northeast High School",
-          "Julia R. Masterman School"
+          "Julia R. Masterman School",
+          "Pennsylvania State University",
+          "Harvard Law School"
         ],
         "employers": [
           {
@@ -187,14 +187,14 @@
         "birthPlace": "Manhattan",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ursula-Burns.jpg",
         "occupations": [
-          "engineer",
-          "business executive"
+          "business executive",
+          "engineer"
         ],
         "education": [
+          "Columbia University",
           "Fu Foundation School of Engineering and Applied Science",
           "Cathedral High School",
-          "New York University Tandon School of Engineering",
-          "Columbia University"
+          "New York University Tandon School of Engineering"
         ],
         "employers": [
           {
@@ -367,9 +367,9 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "entrepreneur",
           "businessperson",
-          "hedge fund manager"
+          "hedge fund manager",
+          "entrepreneur"
         ],
         "education": [
           "Duke University",

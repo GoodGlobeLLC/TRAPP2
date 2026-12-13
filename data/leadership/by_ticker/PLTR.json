@@ -1,6 +1,6 @@
 {
   "ticker": "PLTR",
-  "fetchedAt": "2026-12-06T15:43:48.339648Z",
+  "fetchedAt": "2026-12-13T21:24:21.745287Z",
   "people": [
     {
       "qid": "Q16204157",
@@ -14,8 +14,8 @@
         "birthPlace": "California",
         "image": null,
         "occupations": [
-          "businessperson",
-          "computer scientist"
+          "computer scientist",
+          "businessperson"
         ],
         "education": [
           "Stanford University"
@@ -38,9 +38,9 @@
         "occupations": [
           "manager",
           "banker",
-          "computer scientist",
           "investor",
           "entrepreneur",
+          "computer scientist",
           "writer"
         ],
         "education": [
@@ -83,8 +83,8 @@
         "birthPlace": "California",
         "image": null,
         "occupations": [
-          "businessperson",
-          "computer scientist"
+          "computer scientist",
+          "businessperson"
         ],
         "education": [
           "Stanford University"
@@ -105,20 +105,15 @@
         "birthPlace": "Fremont",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Joe%20Lonsdale.jpg",
         "occupations": [
-          "venture capitalist",
           "angel investor",
-          "businessperson"
+          "businessperson",
+          "venture capitalist"
         ],
         "education": [
           "Mission San Jose High School",
           "Stanford University"
         ],
         "employers": [
-          {
-            "company": "Clarium Capital",
-            "start": null,
-            "end": "2004-01-01"
-          },
           {
             "company": "Addepar",
             "start": "2009-01-01",
@@ -143,6 +138,11 @@
             "company": "Palantir Technologies",
             "start": "2004-01-01",
             "end": "2009-01-01"
+          },
+          {
+            "company": "Clarium Capital",
+            "start": null,
+            "end": "2004-01-01"
           }
         ],
         "positions": [
@@ -181,9 +181,9 @@
         "occupations": [
           "manager",
           "banker",
-          "computer scientist",
           "investor",
           "entrepreneur",
+          "computer scientist",
           "writer"
         ],
         "education": [

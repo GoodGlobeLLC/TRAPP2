@@ -1,6 +1,6 @@
 {
   "ticker": "TRV",
-  "fetchedAt": "2026-12-06T15:43:48.343895Z",
+  "fetchedAt": "2026-12-13T21:24:21.755181Z",
   "people": [
     {
       "qid": "Q1405941",
@@ -21,8 +21,8 @@
           "businessperson"
         ],
         "education": [
-          "University of Pennsylvania",
-          "The Wharton School"
+          "The Wharton School",
+          "University of Pennsylvania"
         ],
         "employers": [],
         "positions": []
@@ -124,8 +124,8 @@
           "businessperson"
         ],
         "education": [
-          "Williams College",
-          "Columbia University"
+          "Columbia University",
+          "Williams College"
         ],
         "employers": [],
         "positions": []
@@ -206,12 +206,12 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "lawyer",
-          "businessperson"
+          "businessperson",
+          "lawyer"
         ],
         "education": [
-          "Yale University",
-          "University of Pennsylvania"
+          "University of Pennsylvania",
+          "Yale University"
         ],
         "employers": [],
         "positions": []
@@ -305,9 +305,9 @@
           "businessperson"
         ],
         "education": [
+          "Stanford University",
           "Jordan High School",
-          "Williams College",
-          "Stanford University"
+          "Williams College"
         ],
         "employers": [],
         "positions": []

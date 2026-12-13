@@ -1,6 +1,6 @@
 {
   "ticker": "T",
-  "fetchedAt": "2026-12-06T15:43:48.343015Z",
+  "fetchedAt": "2026-12-13T21:24:21.753323Z",
   "people": [
     {
       "qid": "Q61985799",
@@ -119,9 +119,9 @@
         ],
         "education": [
           "Harvard Business School",
-          "Harvard University",
           "Collegiate School",
-          "Allen-Stevenson School"
+          "Allen-Stevenson School",
+          "Harvard University"
         ],
         "employers": [],
         "positions": []
@@ -142,9 +142,9 @@
           "financier"
         ],
         "education": [
+          "Harvard Business School",
           "Harvard College",
-          "Harvard Law School",
-          "Harvard Business School"
+          "Harvard Law School"
         ],
         "employers": [],
         "positions": []
@@ -162,14 +162,14 @@
         "birthPlace": "Fort Jackson",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Debra%20Lee%20at%20Fortune%20Most%20Powerful%20Women%20Summit.jpg",
         "occupations": [
-          "businessperson",
-          "lawyer"
+          "lawyer",
+          "businessperson"
         ],
         "education": [
-          "Harvard Law School",
-          "Brown University",
           "James B. Dudley High School",
-          "John F. Kennedy School of Government"
+          "Brown University",
+          "John F. Kennedy School of Government",
+          "Harvard Law School"
         ],
         "employers": [
           {
@@ -418,8 +418,8 @@
         "birthPlace": "Chicago",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Stephen%20J.%20Luczo%20from%20acrofan.jpg",
         "occupations": [
-          "film producer",
-          "entrepreneur"
+          "entrepreneur",
+          "film producer"
         ],
         "education": [
           "Stanford University"

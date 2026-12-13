@@ -1,6 +1,6 @@
 {
   "ticker": "NVDA",
-  "fetchedAt": "2026-12-06T15:43:48.337248Z",
+  "fetchedAt": "2026-12-13T21:24:21.740847Z",
   "people": [
     {
       "qid": "Q305177",
@@ -11,13 +11,13 @@
         "qid": "Q305177",
         "name": "Jensen Huang",
         "dateOfBirth": "1963-02-17",
-        "birthPlace": "Taipei",
+        "birthPlace": "Tainan",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Jensen%20Huang%20Stanford%202026-04-30%20010%20%28cropped%29.jpg",
         "occupations": [
           "electrical engineer",
-          "computer scientist",
-          "chief executive officer",
           "entrepreneur",
+          "chief executive officer",
+          "computer scientist",
           "founder",
           "manager"
         ],
@@ -241,14 +241,14 @@
         "qid": "Q6769848",
         "name": "Mark Stevens",
         "dateOfBirth": "1959-01-01",
-        "birthPlace": null,
+        "birthPlace": "Los Angeles County",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Mark%20Stevens%2C%202017.jpg",
         "occupations": [],
         "education": [
-          "Harvard University",
-          "University of Southern California",
           "Harvard Business School",
-          "USC Viterbi School of Engineering"
+          "USC Viterbi School of Engineering",
+          "Harvard University",
+          "University of Southern California"
         ],
         "employers": [],
         "positions": [
@@ -275,12 +275,12 @@
         "occupations": [
           "biophysicist",
           "military flight engineer",
-          "university teacher",
-          "engineer"
+          "engineer",
+          "university teacher"
         ],
         "education": [
-          "Princeton University",
-          "California Institute of Technology"
+          "California Institute of Technology",
+          "Princeton University"
         ],
         "employers": [
           {
@@ -313,13 +313,13 @@
         "qid": "Q305177",
         "name": "Jensen Huang",
         "dateOfBirth": "1963-02-17",
-        "birthPlace": "Taipei",
+        "birthPlace": "Tainan",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Jensen%20Huang%20Stanford%202026-04-30%20010%20%28cropped%29.jpg",
         "occupations": [
           "electrical engineer",
-          "computer scientist",
-          "chief executive officer",
           "entrepreneur",
+          "chief executive officer",
+          "computer scientist",
           "founder",
           "manager"
         ],
@@ -356,13 +356,13 @@
         "qid": "Q305177",
         "name": "Jensen Huang",
         "dateOfBirth": "1963-02-17",
-        "birthPlace": "Taipei",
+        "birthPlace": "Tainan",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Jensen%20Huang%20Stanford%202026-04-30%20010%20%28cropped%29.jpg",
         "occupations": [
           "electrical engineer",
-          "computer scientist",
-          "chief executive officer",
           "entrepreneur",
+          "chief executive officer",
+          "computer scientist",
           "founder",
           "manager"
         ],
