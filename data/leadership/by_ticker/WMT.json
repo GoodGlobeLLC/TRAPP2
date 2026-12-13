@@ -41,8 +41,8 @@
           "chairperson"
         ],
         "education": [
-          "Georgetown University",
           "Stanford University",
+          "Georgetown University",
           "San Marino High School"
         ],
         "employers": [],
@@ -94,6 +94,11 @@
         ],
         "employers": [
           {
+            "company": "Google",
+            "start": "1999-01-01",
+            "end": "2012-07-01"
+          },
+          {
             "company": "Lumi Labs",
             "start": "2017-07-01",
             "end": null
@@ -102,11 +107,6 @@
             "company": "Yahoo",
             "start": "2012-07-16",
             "end": "2017-06-01"
-          },
-          {
-            "company": "Google",
-            "start": "1999-01-01",
-            "end": "2012-07-01"
           }
         ],
         "positions": [
@@ -160,8 +160,8 @@
           "business executive"
         ],
         "education": [
-          "Stanford University",
-          "St Anne's College"
+          "St Anne's College",
+          "Stanford University"
         ],
         "employers": [],
         "positions": []
@@ -239,8 +239,8 @@
           "chairperson"
         ],
         "education": [
-          "Georgetown University",
           "Stanford University",
+          "Georgetown University",
           "San Marino High School"
         ],
         "employers": [],
@@ -310,8 +310,6 @@
           "military officer"
         ],
         "education": [
-          "Miami Coral Park High School",
-          "University of Virginia Darden School of Business",
           "United States Naval Academy",
           "University of Virginia"
         ],
