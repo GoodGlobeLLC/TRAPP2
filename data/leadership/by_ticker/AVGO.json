@@ -1,6 +1,6 @@
 {
   "ticker": "AVGO",
-  "fetchedAt": "2026-11-22T15:17:35.098375Z",
+  "fetchedAt": "2026-12-13T22:10:22.401523Z",
   "people": [
     {
       "qid": "Q47672827",
@@ -32,11 +32,6 @@
             "end": null
           },
           {
-            "company": "Integrated Circuit Systems",
-            "start": "1994-01-01",
-            "end": "2005-01-01"
-          },
-          {
             "company": "Commodore International",
             "start": "1992-01-01",
             "end": "1994-01-01"
@@ -50,6 +45,11 @@
             "company": "General Motors",
             "start": null,
             "end": null
+          },
+          {
+            "company": "Integrated Circuit Systems",
+            "start": "1994-01-01",
+            "end": "2005-01-01"
           }
         ],
         "positions": [
@@ -271,8 +271,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "businessperson",
-          "accountant"
+          "accountant",
+          "businessperson"
         ],
         "education": [],
         "employers": [
@@ -328,11 +328,6 @@
             "end": null
           },
           {
-            "company": "Integrated Circuit Systems",
-            "start": "1994-01-01",
-            "end": "2005-01-01"
-          },
-          {
             "company": "Commodore International",
             "start": "1992-01-01",
             "end": "1994-01-01"
@@ -346,6 +341,11 @@
             "company": "General Motors",
             "start": null,
             "end": null
+          },
+          {
+            "company": "Integrated Circuit Systems",
+            "start": "1994-01-01",
+            "end": "2005-01-01"
           }
         ],
         "positions": [

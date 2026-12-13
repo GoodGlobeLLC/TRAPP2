@@ -1,6 +1,6 @@
 {
   "ticker": "IBM",
-  "fetchedAt": "2026-11-22T15:17:35.127418Z",
+  "fetchedAt": "2026-12-13T22:10:22.422692Z",
   "people": [
     {
       "qid": "Q84053114",
@@ -10,16 +10,16 @@
       "career": {
         "qid": "Q84053114",
         "name": "Arvind Krishna",
-        "dateOfBirth": "1962-01-01",
+        "dateOfBirth": "1962-11-23",
         "birthPlace": "West Godavari district",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Arvind%20Krishna%20%28born%201962%29%20at%20World%20Economic%20Forum%20Davos%202021.png",
         "occupations": [
           "chief executive officer"
         ],
         "education": [
-          "Stanes Anglo Indian Higher Secondary School",
           "Indian Institute of Technology Kanpur",
-          "University of Illinois Urbana-Champaign"
+          "University of Illinois Urbana-Champaign",
+          "Stanes Anglo Indian Higher Secondary School"
         ],
         "employers": [
           {
@@ -43,8 +43,8 @@
         "birthPlace": "Boston",
         "image": null,
         "occupations": [
-          "fighter pilot",
-          "businessperson"
+          "businessperson",
+          "fighter pilot"
         ],
         "education": [
           "Yale University"
@@ -90,8 +90,8 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ginni%20Rometty%20at%20the%20Fortune%20MPW%20Summit%20in%202011.jpg",
         "occupations": [
           "computer scientist",
-          "businessperson",
-          "entrepreneur"
+          "entrepreneur",
+          "businessperson"
         ],
         "education": [
           "Robert R. McCormick School of Engineering and Applied Science",
@@ -201,8 +201,8 @@
         "birthPlace": "Darwin",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Andrew%20Liveris%2C%202013%20%28cropped%29.jpg",
         "occupations": [
-          "chemist",
-          "businessperson"
+          "businessperson",
+          "chemist"
         ],
         "education": [
           "Darwin High School",
@@ -228,16 +228,16 @@
       "career": {
         "qid": "Q84053114",
         "name": "Arvind Krishna",
-        "dateOfBirth": "1962-01-01",
+        "dateOfBirth": "1962-11-23",
         "birthPlace": "West Godavari district",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Arvind%20Krishna%20%28born%201962%29%20at%20World%20Economic%20Forum%20Davos%202021.png",
         "occupations": [
           "chief executive officer"
         ],
         "education": [
-          "Stanes Anglo Indian Higher Secondary School",
           "Indian Institute of Technology Kanpur",
-          "University of Illinois Urbana-Champaign"
+          "University of Illinois Urbana-Champaign",
+          "Stanes Anglo Indian Higher Secondary School"
         ],
         "employers": [
           {
@@ -262,9 +262,9 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Thomas%20Buberl%20at%20World%20Economic%20Forum%20Davos%202021.png",
         "occupations": [
           "business manager",
-          "chairperson of the executive board",
           "bank teller",
-          "businessperson"
+          "businessperson",
+          "chairperson of the executive board"
         ],
         "education": [
           "University of St. Gallen",
@@ -398,9 +398,9 @@
         "birthPlace": "Kansas City",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Alex%20Gorsky%20at%20World%20Economic%20Forum.jpg",
         "occupations": [
-          "business executive",
+          "entrepreneur",
           "merchant",
-          "entrepreneur"
+          "business executive"
         ],
         "education": [
           "The Wharton School",
@@ -449,9 +449,9 @@
           "military officer"
         ],
         "education": [
-          "Gateway High School",
           "United States Army Command and General Staff College",
-          "United States Naval Academy"
+          "United States Naval Academy",
+          "Gateway High School"
         ],
         "employers": [
           {
@@ -482,8 +482,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "businessperson",
-          "chief executive officer"
+          "chief executive officer",
+          "businessperson"
         ],
         "education": [],
         "employers": [],
@@ -512,7 +512,6 @@
           "entrepreneur"
         ],
         "education": [
-          "Wake Forest University",
           "Vanderbilt University"
         ],
         "employers": [

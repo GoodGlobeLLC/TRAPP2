@@ -1,6 +1,6 @@
 {
   "ticker": "AAPL",
-  "fetchedAt": "2026-11-22T15:17:35.089814Z",
+  "fetchedAt": "2026-12-13T22:10:22.395447Z",
   "people": [
     {
       "qid": "Q265852",
@@ -14,12 +14,12 @@
         "birthPlace": "Mobile",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Tim%20Cook%20in%20New%20York%20City%20-%202026%20%28cropped%29.jpg",
         "occupations": [
-          "presenter",
-          "manager",
           "chief executive officer",
+          "presenter",
           "computer scientist",
-          "businessperson",
-          "engineer"
+          "manager",
+          "engineer",
+          "businessperson"
         ],
         "education": [
           "Rostrevor College",
@@ -62,8 +62,8 @@
         "birthPlace": "Seattle",
         "image": null,
         "occupations": [
-          "molecular biologist",
           "biochemist",
+          "molecular biologist",
           "businessperson"
         ],
         "education": [
@@ -177,24 +177,24 @@
         "birthPlace": "Washington, D.C.",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Al%20Gore%2C%20Vice%20President%20of%20the%20United%20States%2C%20official%20portrait%201994.jpg",
         "occupations": [
+          "financier",
+          "journalist",
+          "university teacher",
           "climate activist",
           "orator",
           "environmentalist",
           "blogger",
-          "financier",
-          "journalist",
           "farmer",
-          "university teacher",
-          "politician",
           "businessperson",
+          "politician",
           "writer"
         ],
         "education": [
-          "Defense Information School",
           "Harvard College",
           "Vanderbilt University",
           "Vanderbilt University Divinity School",
-          "St. Albans School"
+          "St. Albans School",
+          "Defense Information School"
         ],
         "employers": [
           {
@@ -204,6 +204,12 @@
           }
         ],
         "positions": [
+          {
+            "title": "United States senator",
+            "company": null,
+            "start": "1989-01-03",
+            "end": "1991-01-03"
+          },
           {
             "title": "United States representative",
             "company": null,
@@ -233,12 +239,6 @@
             "company": null,
             "start": "1985-01-03",
             "end": "1987-01-03"
-          },
-          {
-            "title": "United States senator",
-            "company": null,
-            "start": "1989-01-03",
-            "end": "1991-01-03"
           },
           {
             "title": "United States representative",
@@ -279,8 +279,8 @@
         "birthPlace": "Seattle",
         "image": null,
         "occupations": [
-          "molecular biologist",
           "biochemist",
+          "molecular biologist",
           "businessperson"
         ],
         "education": [
@@ -351,21 +351,21 @@
         "birthPlace": "San Jose",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Steve%20Wozniak.jpg",
         "occupations": [
-          "inventor",
+          "computer scientist",
           "programmer",
           "engineer",
-          "entrepreneur",
           "electronics technician",
-          "computer scientist",
+          "inventor",
+          "entrepreneur",
           "businessperson",
           "teacher",
           "actor"
         ],
         "education": [
-          "University of California, Berkeley",
           "University of Colorado",
           "De Anza College",
           "University of Colorado Boulder",
+          "University of California, Berkeley",
           "Homestead High School"
         ],
         "employers": [
@@ -388,21 +388,6 @@
             "company": "Apple Inc.",
             "start": null,
             "end": null
-          },
-          {
-            "company": "Atari, Inc.",
-            "start": null,
-            "end": null
-          },
-          {
-            "company": "Hewlett-Packard",
-            "start": null,
-            "end": null
-          },
-          {
-            "company": "University of Technology Sydney",
-            "start": null,
-            "end": null
           }
         ],
         "positions": []
@@ -418,13 +403,13 @@
         "name": "Steve Jobs",
         "dateOfBirth": "1955-02-24",
         "birthPlace": "San Francisco",
-        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Steve%20Jobs%20Headshot%202010-CROP2.jpg",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Steve%20Jobs%20with%20red%20shawl%20edit.jpg",
         "occupations": [
-          "designer",
           "technology entrepreneur",
+          "designer",
           "film producer",
-          "financier",
           "founder",
+          "financier",
           "general manager",
           "executive producer",
           "entrepreneur",
@@ -448,17 +433,12 @@
             "end": null
           },
           {
-            "company": "Atari, Inc.",
+            "company": "Apple Inc.",
             "start": null,
             "end": null
           },
           {
             "company": "Pixar",
-            "start": null,
-            "end": null
-          },
-          {
-            "company": "Apple Inc.",
             "start": null,
             "end": null
           }

@@ -1,6 +1,6 @@
 {
   "ticker": "CI",
-  "fetchedAt": "2026-11-22T15:17:35.105668Z",
+  "fetchedAt": "2026-12-13T22:10:22.406918Z",
   "people": [
     {
       "qid": "Q109562106",
@@ -75,8 +75,8 @@
       "career": {
         "qid": "Q109561430",
         "name": "George Kurian",
-        "dateOfBirth": null,
-        "birthPlace": "Kerala",
+        "dateOfBirth": "1966-01-01",
+        "birthPlace": "Pampady",
         "image": null,
         "occupations": [
           "chief executive officer"
@@ -127,7 +127,7 @@
         "qid": "Q109552147",
         "name": "Elder Granger",
         "dateOfBirth": "1954-01-13",
-        "birthPlace": null,
+        "birthPlace": "West Memphis",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Elder%20Granger%20in%202024.jpg",
         "occupations": [
           "military personnel"
@@ -172,8 +172,7 @@
           "businessperson"
         ],
         "education": [
-          "Wake Forest University School of Business",
-          "Wake Forest University"
+          "Wake Forest University School of Business"
         ],
         "employers": [],
         "positions": []
@@ -238,12 +237,12 @@
           "physician"
         ],
         "education": [
-          "Harvard University",
-          "Harvard\u2013MIT Division of Health Sciences and Technology",
-          "Austin High School",
           "University of Texas at Austin",
           "John F. Kennedy School of Government",
-          "Massachusetts Institute of Technology"
+          "Harvard\u2013MIT Division of Health Sciences and Technology",
+          "Austin High School",
+          "Massachusetts Institute of Technology",
+          "Harvard University"
         ],
         "employers": [],
         "positions": [
@@ -292,8 +291,8 @@
       "career": {
         "qid": "Q5232570",
         "name": "David Cordani",
-        "dateOfBirth": "1966-01-01",
-        "birthPlace": null,
+        "dateOfBirth": "1966-02-10",
+        "birthPlace": "Waterbury",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Cordani%20Cropped.jpg",
         "occupations": [
           "businessperson"

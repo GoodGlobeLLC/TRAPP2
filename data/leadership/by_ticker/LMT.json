@@ -1,6 +1,6 @@
 {
   "ticker": "LMT",
-  "fetchedAt": "2026-11-22T15:17:35.134420Z",
+  "fetchedAt": "2026-12-13T22:10:22.427847Z",
   "people": [
     {
       "qid": "Q110610881",
@@ -11,7 +11,7 @@
         "qid": "Q110610881",
         "name": "James D. Taiclet",
         "dateOfBirth": "1960-05-13",
-        "birthPlace": null,
+        "birthPlace": "Pittsburgh",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Jim%20Taiclet%20at%20the%20House%20Armed%20Services%20Committee%20%282023%29%2002.png",
         "occupations": [
           "business executive"
@@ -52,7 +52,7 @@
         "qid": "Q110610881",
         "name": "James D. Taiclet",
         "dateOfBirth": "1960-05-13",
-        "birthPlace": null,
+        "birthPlace": "Pittsburgh",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Jim%20Taiclet%20at%20the%20House%20Armed%20Services%20Committee%20%282023%29%2002.png",
         "occupations": [
           "business executive"
@@ -152,8 +152,8 @@
           "businessperson"
         ],
         "education": [
-          "Massachusetts Institute of Technology",
-          "MIT Sloan School of Management"
+          "MIT Sloan School of Management",
+          "Massachusetts Institute of Technology"
         ],
         "employers": [],
         "positions": []
@@ -196,9 +196,9 @@
           "military officer"
         ],
         "education": [
+          "United States Naval Academy",
           "Georgia Tech",
           "University of West Florida",
-          "United States Naval Academy",
           "Harvard University"
         ],
         "employers": [],
@@ -214,11 +214,11 @@
         "qid": "Q7791054",
         "name": "Thomas J. Falk",
         "dateOfBirth": "1959-01-01",
-        "birthPlace": null,
+        "birthPlace": "Waterloo",
         "image": null,
         "occupations": [
-          "merchant",
-          "entrepreneur"
+          "entrepreneur",
+          "merchant"
         ],
         "education": [
           "Wisconsin School of Business",
@@ -238,7 +238,7 @@
       "career": {
         "qid": "Q6282969",
         "name": "Joseph F. Dunford, Jr.",
-        "dateOfBirth": "1955-05-14",
+        "dateOfBirth": "1955-12-23",
         "birthPlace": "Boston",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/General%20Joseph%20F.%20Dunford.jpg",
         "occupations": [
@@ -370,8 +370,8 @@
         "birthPlace": "Hibbing",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Bruce%20Carlson%20NRO.jpg",
         "occupations": [
-          "priest",
-          "military officer"
+          "military officer",
+          "priest"
         ],
         "education": [
           "University of Minnesota Duluth",
@@ -393,14 +393,14 @@
         "birthPlace": "Oakland",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Dan%20Akerson%20%286720557213%29.jpg",
         "occupations": [
-          "military officer",
           "businessperson",
+          "military officer",
           "manager"
         ],
         "education": [
-          "London School of Economics and Political Science",
           "Mankato West High School",
-          "United States Naval Academy"
+          "United States Naval Academy",
+          "London School of Economics and Political Science"
         ],
         "employers": [
           {

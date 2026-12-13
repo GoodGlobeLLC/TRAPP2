@@ -1,6 +1,6 @@
 {
   "ticker": "JPM",
-  "fetchedAt": "2026-11-22T15:17:35.131126Z",
+  "fetchedAt": "2026-12-13T22:10:22.425480Z",
   "people": [
     {
       "qid": "Q922169",
@@ -24,17 +24,17 @@
         ],
         "employers": [
           {
-            "company": "Goldman Sachs",
-            "start": null,
-            "end": null
-          },
-          {
             "company": "JPMorgan Chase",
             "start": "2004-07-01",
             "end": null
           },
           {
             "company": "Boston Consulting Group",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Goldman Sachs",
             "start": null,
             "end": null
           },
@@ -155,11 +155,6 @@
         ],
         "employers": [
           {
-            "company": "General Dynamics",
-            "start": "2001-05-01",
-            "end": null
-          },
-          {
             "company": "United States Department of Defense",
             "start": "1997-01-01",
             "end": "2001-01-01"
@@ -167,6 +162,11 @@
           {
             "company": "Central Intelligence Agency",
             "start": null,
+            "end": null
+          },
+          {
+            "company": "General Dynamics",
+            "start": "2001-05-01",
             "end": null
           }
         ],
@@ -202,8 +202,8 @@
           "chief executive officer"
         ],
         "education": [
-          "Colgate University",
           "Harvard Business School",
+          "Colgate University",
           "Harvard University"
         ],
         "employers": [
@@ -335,20 +335,20 @@
           "engineer"
         ],
         "education": [
-          "Indiana University",
           "Northwestern University",
-          "Rensselaer Polytechnic Institute"
+          "Rensselaer Polytechnic Institute",
+          "Indiana University"
         ],
         "employers": [
-          {
-            "company": "General Motors",
-            "start": "1994-01-01",
-            "end": "2019-01-01"
-          },
           {
             "company": "Amazon",
             "start": "2019-01-01",
             "end": "2022-01-01"
+          },
+          {
+            "company": "General Motors",
+            "start": "1994-01-01",
+            "end": "2019-01-01"
           },
           {
             "company": "Alto Pharmacy",
@@ -378,9 +378,9 @@
         "birthPlace": "Kansas City",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Alex%20Gorsky%20at%20World%20Economic%20Forum.jpg",
         "occupations": [
-          "business executive",
+          "entrepreneur",
           "merchant",
-          "entrepreneur"
+          "business executive"
         ],
         "education": [
           "The Wharton School",
@@ -423,7 +423,7 @@
         "qid": "Q16185302",
         "name": "James Crown",
         "dateOfBirth": "1953-06-25",
-        "birthPlace": null,
+        "birthPlace": "Chicago",
         "image": null,
         "occupations": [
           "businessperson"
@@ -455,14 +455,14 @@
         "birthPlace": "Scranton",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Mark%20Weinberger%20at%20the%20EY%20World%20Entrepreneur%20of%20the%20Year%202016.png",
         "occupations": [
-          "politician",
-          "entrepreneur"
+          "entrepreneur",
+          "politician"
         ],
         "education": [
-          "Case Western Reserve University",
-          "Georgetown University Law Center",
           "Emory University",
           "Georgetown University",
+          "Case Western Reserve University",
+          "Georgetown University Law Center",
           "Weatherhead School of Management"
         ],
         "employers": [],
@@ -510,17 +510,17 @@
         ],
         "employers": [
           {
-            "company": "Goldman Sachs",
-            "start": null,
-            "end": null
-          },
-          {
             "company": "JPMorgan Chase",
             "start": "2004-07-01",
             "end": null
           },
           {
             "company": "Boston Consulting Group",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Goldman Sachs",
             "start": null,
             "end": null
           },
@@ -558,8 +558,8 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ginni%20Rometty%20at%20the%20Fortune%20MPW%20Summit%20in%202011.jpg",
         "occupations": [
           "computer scientist",
-          "businessperson",
-          "entrepreneur"
+          "entrepreneur",
+          "businessperson"
         ],
         "education": [
           "Robert R. McCormick School of Engineering and Applied Science",

@@ -1,6 +1,6 @@
 {
   "ticker": "CMCSA",
-  "fetchedAt": "2026-11-22T15:17:35.106367Z",
+  "fetchedAt": "2026-12-13T22:10:22.407396Z",
   "people": [
     {
       "qid": "Q4964404",
@@ -50,8 +50,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "academic",
-          "businessperson"
+          "businessperson",
+          "academic"
         ],
         "education": [
           "Rice University",
@@ -139,9 +139,9 @@
           "businessperson"
         ],
         "education": [
-          "Harvard Business School",
           "London School of Economics and Political Science",
-          "Stanford University"
+          "Stanford University",
+          "Harvard Business School"
         ],
         "employers": [],
         "positions": []
@@ -155,16 +155,16 @@
       "career": {
         "qid": "Q108809595",
         "name": "Madeline Bell",
-        "dateOfBirth": null,
-        "birthPlace": null,
+        "dateOfBirth": "1961-05-11",
+        "birthPlace": "Delaware County",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Madeline%20Bell%20Headshot%202022.jpg",
         "occupations": [
-          "nurse",
-          "business executive"
+          "business executive",
+          "nurse"
         ],
         "education": [
-          "University of Pennsylvania",
-          "Villanova University"
+          "Villanova University",
+          "University of Pennsylvania"
         ],
         "employers": [],
         "positions": []
@@ -199,8 +199,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "chief executive officer",
-          "business executive"
+          "business executive",
+          "chief executive officer"
         ],
         "education": [],
         "employers": [
@@ -327,8 +327,8 @@
           "businessperson"
         ],
         "education": [
-          "The Wharton School",
-          "University of Pennsylvania"
+          "University of Pennsylvania",
+          "The Wharton School"
         ],
         "employers": [
           {

@@ -1,6 +1,6 @@
 {
   "ticker": "ADBE",
-  "fetchedAt": "2026-11-22T15:17:35.092579Z",
+  "fetchedAt": "2026-12-13T22:10:22.397436Z",
   "people": [
     {
       "qid": "Q2622748",
@@ -14,16 +14,15 @@
         "birthPlace": "Hyderabad",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Adobe%20CEO%20Shantanu%20Narayen.jpg",
         "occupations": [
-          "businessperson",
-          "computer scientist"
+          "computer scientist",
+          "businessperson"
         ],
         "education": [
           "University of California, Berkeley",
           "Haas School of Business",
           "Osmania University",
           "Bowling Green State University",
-          "North-Eastern Hill University",
-          "University of California, Berkeley"
+          "North-Eastern Hill University"
         ],
         "employers": [],
         "positions": [
@@ -182,8 +181,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "businessperson",
-          "entrepreneur"
+          "entrepreneur",
+          "businessperson"
         ],
         "education": [],
         "employers": [
@@ -413,16 +412,15 @@
         "birthPlace": "Hyderabad",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Adobe%20CEO%20Shantanu%20Narayen.jpg",
         "occupations": [
-          "businessperson",
-          "computer scientist"
+          "computer scientist",
+          "businessperson"
         ],
         "education": [
           "University of California, Berkeley",
           "Haas School of Business",
           "Osmania University",
           "Bowling Green State University",
-          "North-Eastern Hill University",
-          "University of California, Berkeley"
+          "North-Eastern Hill University"
         ],
         "employers": [],
         "positions": [
@@ -453,9 +451,9 @@
         "birthPlace": "Cleveland",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Charles%20Geschke%20photo.png",
         "occupations": [
+          "university teacher",
           "software developer",
           "entrepreneur",
-          "software developer",
           "computer scientist"
         ],
         "education": [
@@ -463,6 +461,11 @@
           "Carnegie Mellon University"
         ],
         "employers": [
+          {
+            "company": "Adobe",
+            "start": null,
+            "end": null
+          },
           {
             "company": "Palo Alto Research Center",
             "start": "1972-01-01",
@@ -472,11 +475,6 @@
             "company": "John Carroll University",
             "start": "1963-01-01",
             "end": "1968-01-01"
-          },
-          {
-            "company": "Adobe",
-            "start": null,
-            "end": null
           }
         ],
         "positions": [
@@ -501,10 +499,10 @@
         "birthPlace": "Salt Lake City",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/John%20Warnock%202008.jpg",
         "occupations": [
-          "businessperson",
-          "mathematician",
           "entrepreneur",
+          "mathematician",
           "computer scientist",
+          "businessperson",
           "engineer"
         ],
         "education": [
@@ -513,17 +511,17 @@
         ],
         "employers": [
           {
+            "company": "Adobe",
+            "start": null,
+            "end": null
+          },
+          {
             "company": "Palo Alto Research Center",
             "start": "1978-01-01",
             "end": "1982-01-01"
           },
           {
             "company": "Evans & Sutherland",
-            "start": null,
-            "end": null
-          },
-          {
-            "company": "Adobe",
             "start": null,
             "end": null
           }

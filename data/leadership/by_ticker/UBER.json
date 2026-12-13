@@ -1,6 +1,6 @@
 {
   "ticker": "UBER",
-  "fetchedAt": "2026-12-06T15:43:48.344840Z",
+  "fetchedAt": "2026-12-13T22:10:22.450835Z",
   "people": [
     {
       "qid": "Q5221979",
@@ -84,8 +84,8 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Yasir%20Al-Rumayyan%20Argentina%20v%20Spain%2019%20July%202026-285.jpg",
         "occupations": [
           "sports executive",
-          "businessperson",
-          "chairperson"
+          "chairperson",
+          "businessperson"
         ],
         "education": [
           "King Faisal University"
@@ -123,7 +123,7 @@
         "qid": "Q29646366",
         "name": "Robert A. Eckert",
         "dateOfBirth": "1954-01-01",
-        "birthPlace": null,
+        "birthPlace": "Elmhurst",
         "image": null,
         "occupations": [
           "businessperson"
@@ -350,12 +350,12 @@
           "entrepreneur"
         ],
         "education": [
-          "Harvard University",
-          "Yale University",
           "Antioch Community High School",
           "Howard University",
           "Harvard Business School",
-          "Massachusetts Institute of Technology"
+          "Yale University",
+          "Massachusetts Institute of Technology",
+          "Harvard University"
         ],
         "employers": [
           {
@@ -379,8 +379,8 @@
         "birthPlace": "Manhattan",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ursula-Burns.jpg",
         "occupations": [
-          "engineer",
-          "business executive"
+          "business executive",
+          "engineer"
         ],
         "education": [
           "Fu Foundation School of Engineering and Applied Science",

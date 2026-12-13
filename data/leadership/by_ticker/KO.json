@@ -1,6 +1,6 @@
 {
   "ticker": "KO",
-  "fetchedAt": "2026-11-22T15:17:35.132808Z",
+  "fetchedAt": "2026-12-13T22:10:22.426737Z",
   "people": [
     {
       "qid": "Q5398061",
@@ -27,11 +27,6 @@
             "end": "2015-03-01"
           },
           {
-            "company": "University of Oxford",
-            "start": "2003-01-01",
-            "end": "2005-01-01"
-          },
-          {
             "company": "University of Copenhagen",
             "start": null,
             "end": null
@@ -40,6 +35,11 @@
             "company": "University of Cambridge",
             "start": "2015-10-01",
             "end": null
+          },
+          {
+            "company": "University of Oxford",
+            "start": "2003-01-01",
+            "end": "2005-01-01"
           }
         ],
         "positions": [

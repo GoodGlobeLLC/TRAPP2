@@ -1,6 +1,6 @@
 {
   "ticker": "AXP",
-  "fetchedAt": "2026-11-22T15:17:35.098980Z",
+  "fetchedAt": "2026-12-13T22:10:22.401952Z",
   "people": [
     {
       "qid": "Q52272598",
@@ -11,7 +11,7 @@
         "qid": "Q52272598",
         "name": "Stephen Squeri",
         "dateOfBirth": "1959-03-05",
-        "birthPlace": null,
+        "birthPlace": "Astoria",
         "image": null,
         "occupations": [
           "chief executive officer",
@@ -36,10 +36,10 @@
         "birthPlace": "Harrison",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Peter%20Chernin%20-%20World%20Economic%20Forum%20Annual%20Meeting%20Davos%202009.jpg",
         "occupations": [
-          "entrepreneur",
           "film producer",
           "financier",
           "television producer",
+          "entrepreneur",
           "businessperson"
         ],
         "education": [
@@ -123,9 +123,9 @@
           "businessperson"
         ],
         "education": [
-          "Harvard Business School",
+          "Harvard University",
           "Dartmouth College",
-          "Harvard University"
+          "Harvard Business School"
         ],
         "employers": [],
         "positions": []
@@ -139,7 +139,7 @@
       "career": {
         "qid": "Q5081643",
         "name": "Charles Phillips",
-        "dateOfBirth": "1959-01-01",
+        "dateOfBirth": "1959-06-01",
         "birthPlace": "Little Rock",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Charles%20Phillips%20makes%20the%20introductions.jpg",
         "occupations": [
@@ -167,13 +167,12 @@
         "birthPlace": "Cedar City",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Mike%20Leavitt.jpg",
         "occupations": [
-          "elector",
           "blogger",
-          "economist",
           "public figure",
+          "elector",
           "politician",
-          "governor",
-          "economist"
+          "economist",
+          "governor"
         ],
         "education": [
           "Cedar High School",
@@ -214,10 +213,10 @@
         "birthPlace": "Chicago",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Charlene%20Barshefsky%20official%20portrait.jpg",
         "occupations": [
+          "businessperson",
           "diplomat",
-          "lawyer",
           "politician",
-          "businessperson"
+          "lawyer"
         ],
         "education": [
           "Von Steuben Metropolitan Science Center",
@@ -287,9 +286,9 @@
           "businessperson"
         ],
         "education": [
-          "Stanford Law School",
           "Vassar College",
-          "The Wharton School"
+          "The Wharton School",
+          "Stanford Law School"
         ],
         "employers": [],
         "positions": []
@@ -367,7 +366,7 @@
         "qid": "Q52272598",
         "name": "Stephen Squeri",
         "dateOfBirth": "1959-03-05",
-        "birthPlace": null,
+        "birthPlace": "Astoria",
         "image": null,
         "occupations": [
           "chief executive officer",
@@ -414,6 +413,18 @@
           }
         ],
         "positions": [
+          {
+            "title": "Director of National Intelligence",
+            "company": null,
+            "start": "2026-08-03",
+            "end": null
+          },
+          {
+            "title": "United States Attorney for the Southern District of New York",
+            "company": null,
+            "start": "2025-04-22",
+            "end": "2026-07-29"
+          },
           {
             "title": "Director of National Intelligence",
             "company": null,

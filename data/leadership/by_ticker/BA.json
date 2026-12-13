@@ -1,6 +1,6 @@
 {
   "ticker": "BA",
-  "fetchedAt": "2026-11-22T15:17:35.099530Z",
+  "fetchedAt": "2026-12-13T22:10:22.402327Z",
   "people": [
     {
       "qid": "Q104862847",
@@ -42,7 +42,7 @@
       "career": {
         "qid": "Q96385593",
         "name": "Keith Williams",
-        "dateOfBirth": null,
+        "dateOfBirth": "1956-05-13",
         "birthPlace": "Teesside",
         "image": null,
         "occupations": [
@@ -130,10 +130,10 @@
         "birthPlace": "Perth",
         "image": null,
         "occupations": [
-          "cricketer",
           "merchant",
-          "engineer",
-          "businessperson"
+          "cricketer",
+          "businessperson",
+          "engineer"
         ],
         "education": [
           "Christ Church Grammar School",
@@ -243,9 +243,9 @@
         "image": null,
         "occupations": [
           "manager",
-          "politician",
           "university teacher",
-          "economist"
+          "economist",
+          "politician"
         ],
         "education": [
           "University of Glasgow",
@@ -274,8 +274,8 @@
         "birthPlace": "London",
         "image": null,
         "occupations": [
-          "politician",
-          "businessperson"
+          "businessperson",
+          "politician"
         ],
         "education": [
           "Haileybury and Imperial Service College",
@@ -304,8 +304,8 @@
         "birthPlace": "Brentwood",
         "image": null,
         "occupations": [
-          "politician",
-          "farmer"
+          "farmer",
+          "politician"
         ],
         "education": [],
         "employers": [],
@@ -331,8 +331,8 @@
         "birthPlace": "London",
         "image": null,
         "occupations": [
-          "association football player",
-          "businessperson"
+          "businessperson",
+          "association football player"
         ],
         "education": [
           "Westminster City School"

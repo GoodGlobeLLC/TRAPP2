@@ -1,6 +1,6 @@
 {
   "ticker": "DIS",
-  "fetchedAt": "2026-11-22T15:17:35.114081Z",
+  "fetchedAt": "2026-12-13T22:10:22.412706Z",
   "people": [
     {
       "qid": "Q86408516",
@@ -55,7 +55,7 @@
         "qid": "Q69598904",
         "name": "Josh D'Amaro",
         "dateOfBirth": "1971-02-10",
-        "birthPlace": "Medford",
+        "birthPlace": "Medfield",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Josh%20D%27Amaro%20Warrior%20Games%202022%20%28cropped%29.jpg",
         "occupations": [
           "chairperson",
@@ -102,12 +102,12 @@
         "qid": "Q727953",
         "name": "Michael Eisner",
         "dateOfBirth": "1942-03-07",
-        "birthPlace": "New York City",
+        "birthPlace": "Mount Kisco",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/MichaelEisnerOct10.jpg",
         "occupations": [
           "chief executive officer",
-          "entrepreneur",
-          "businessperson"
+          "businessperson",
+          "entrepreneur"
         ],
         "education": [
           "Lawrenceville School",
@@ -160,11 +160,11 @@
         "birthPlace": "Oceanside",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/2018%20Bob%20Iger%20%28cropped%29.jpg",
         "occupations": [
-          "film producer",
-          "business executive",
-          "television producer",
           "businessperson",
-          "entrepreneur"
+          "television producer",
+          "entrepreneur",
+          "film producer",
+          "business executive"
         ],
         "education": [
           "The Center for Early Education",
@@ -231,12 +231,12 @@
       "career": {
         "qid": "Q535362",
         "name": "Susan Arnold",
-        "dateOfBirth": "1954-01-01",
+        "dateOfBirth": "1954-03-08",
         "birthPlace": "Pittsburgh",
         "image": null,
         "occupations": [
-          "businessperson",
-          "manager"
+          "manager",
+          "businessperson"
         ],
         "education": [
           "Joseph M. Katz Graduate School of Business",
@@ -291,12 +291,11 @@
           "politician"
         ],
         "education": [
-          "Princeton University",
           "Princeton School of Public and International Affairs",
           "St Antony's College",
-          "The Branson School",
-          "Harvard Law School",
           "University of Oxford",
+          "Harvard Law School",
+          "The Branson School",
           "Princeton University"
         ],
         "employers": [],
@@ -331,10 +330,10 @@
           "business executive"
         ],
         "education": [
-          "Stanford University",
           "Waterford Mott High School",
           "Kettering University",
-          "Stanford Graduate School of Business"
+          "Stanford Graduate School of Business",
+          "Stanford University"
         ],
         "employers": [
           {
@@ -446,12 +445,12 @@
       "career": {
         "qid": "Q535362",
         "name": "Susan Arnold",
-        "dateOfBirth": "1954-01-01",
+        "dateOfBirth": "1954-03-08",
         "birthPlace": "Pittsburgh",
         "image": null,
         "occupations": [
-          "businessperson",
-          "manager"
+          "manager",
+          "businessperson"
         ],
         "education": [
           "Joseph M. Katz Graduate School of Business",
@@ -481,15 +480,15 @@
         "birthPlace": "Holon",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Safra%20Catz%202014%20%28cropped%29.jpg",
         "occupations": [
-          "chief financial officer",
           "businessperson",
-          "banker"
+          "banker",
+          "chief financial officer"
         ],
         "education": [
+          "The Wharton School",
           "Harvard Law School",
           "Brookline High School",
-          "University of Pennsylvania Carey Law School",
-          "The Wharton School"
+          "University of Pennsylvania Carey Law School"
         ],
         "employers": [
           {
@@ -504,18 +503,6 @@
           }
         ],
         "positions": [
-          {
-            "title": "chief financial officer",
-            "company": null,
-            "start": "2005-11-01",
-            "end": "2008-09-01"
-          },
-          {
-            "title": "lecturer",
-            "company": null,
-            "start": null,
-            "end": null
-          },
           {
             "title": "Directrice",
             "company": null,
@@ -539,6 +526,18 @@
             "company": null,
             "start": "2011-04-01",
             "end": "2008-09-01"
+          },
+          {
+            "title": "chief financial officer",
+            "company": null,
+            "start": "2005-11-01",
+            "end": "2008-09-01"
+          },
+          {
+            "title": "lecturer",
+            "company": null,
+            "start": null,
+            "end": null
           }
         ]
       }
@@ -604,8 +603,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "board member",
-          "businessperson"
+          "businessperson",
+          "board member"
         ],
         "education": [
           "Indiana University",

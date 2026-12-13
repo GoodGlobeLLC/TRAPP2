@@ -1,6 +1,6 @@
 {
   "ticker": "CVX",
-  "fetchedAt": "2026-11-22T15:17:35.112230Z",
+  "fetchedAt": "2026-12-13T22:10:22.411252Z",
   "people": [
     {
       "qid": "Q48562446",
@@ -67,9 +67,9 @@
           "businessperson"
         ],
         "education": [
+          "University of Michigan Law School",
           "University of Michigan",
-          "Wesleyan University",
-          "University of Michigan Law School"
+          "Wesleyan University"
         ],
         "employers": [],
         "positions": []
@@ -90,8 +90,8 @@
           "entrepreneur"
         ],
         "education": [
-          "Harvard Law School",
-          "Harvard University"
+          "Harvard University",
+          "Harvard Law School"
         ],
         "employers": [],
         "positions": []
@@ -112,9 +112,9 @@
           "businessperson"
         ],
         "education": [
-          "Harvard Business School",
+          "Harvard University",
           "Georgia Tech",
-          "Harvard University"
+          "Harvard Business School"
         ],
         "employers": [
           {
@@ -146,9 +146,9 @@
           "businessperson"
         ],
         "education": [
-          "Harvard Business School",
           "Columbia Business School",
           "University of Alabama",
+          "Harvard Business School",
           "Columbia University"
         ],
         "employers": [
@@ -197,8 +197,8 @@
           "academic administrator"
         ],
         "education": [
-          "Princeton University",
-          "University of Southern California"
+          "University of Southern California",
+          "Princeton University"
         ],
         "employers": [
           {
@@ -207,12 +207,12 @@
             "end": null
           },
           {
-            "company": "Stanford University",
+            "company": "Massachusetts Institute of Technology",
             "start": null,
             "end": null
           },
           {
-            "company": "Massachusetts Institute of Technology",
+            "company": "Stanford University",
             "start": null,
             "end": null
           }
@@ -350,17 +350,22 @@
         "birthPlace": "The Bronx",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/DrWandaMAustin.jpg",
         "occupations": [
-          "engineer",
-          "military flight engineer"
+          "military flight engineer",
+          "engineer"
         ],
         "education": [
-          "USC Viterbi School of Engineering",
           "Bronx High School of Science",
           "Franklin & Marshall College",
+          "USC Viterbi School of Engineering",
           "University of Pittsburgh",
           "University of Southern California"
         ],
         "employers": [
+          {
+            "company": "Apple Inc.",
+            "start": null,
+            "end": null
+          },
           {
             "company": "The Aerospace Corporation",
             "start": "1979-01-01",
@@ -444,11 +449,10 @@
         "birthPlace": "Palo Alto",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ambassador%20Jon%20Huntsman.jpg",
         "occupations": [
+          "governor",
           "diplomat",
-          "missionary",
-          "governor",
           "ambassador",
-          "governor",
+          "missionary",
           "politician"
         ],
         "education": [

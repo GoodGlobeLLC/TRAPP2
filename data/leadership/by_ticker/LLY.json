@@ -1,6 +1,6 @@
 {
   "ticker": "LLY",
-  "fetchedAt": "2026-11-22T15:17:35.133780Z",
+  "fetchedAt": "2026-12-13T22:10:22.427413Z",
   "people": [
     {
       "qid": "Q118706826",
@@ -199,19 +199,19 @@
           "crossword creator"
         ],
         "education": [
-          "Yale University",
-          "Harvard University"
+          "Harvard University",
+          "Yale University"
         ],
         "employers": [
-          {
-            "company": "National Bureau of Economic Research",
-            "start": "2001-01-01",
-            "end": null
-          },
           {
             "company": "Council of Economic Advisers",
             "start": "2005-01-01",
             "end": "2007-01-01"
+          },
+          {
+            "company": "National Bureau of Economic Research",
+            "start": "2001-01-01",
+            "end": null
           },
           {
             "company": "University of California, Los Angeles",
@@ -269,11 +269,6 @@
         ],
         "employers": [
           {
-            "company": "Goldman Sachs",
-            "start": "2023-02-01",
-            "end": null
-          },
-          {
             "company": "Cisco",
             "start": "2009-09-01",
             "end": "2019-07-01"
@@ -282,6 +277,11 @@
             "company": "Intel",
             "start": "2019-09-01",
             "end": "2023-02-01"
+          },
+          {
+            "company": "Goldman Sachs",
+            "start": "2023-02-01",
+            "end": null
           }
         ],
         "positions": [
@@ -309,9 +309,9 @@
           "businessperson"
         ],
         "education": [
-          "Harvard Law School",
+          "Princeton University",
           "Harvard Business School",
-          "Princeton University"
+          "Harvard Law School"
         ],
         "employers": [
           {
@@ -380,8 +380,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "businessperson",
-          "immunologist"
+          "immunologist",
+          "businessperson"
         ],
         "education": [
           "University of Texas Southwestern Medical Center",
@@ -457,8 +457,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "basketball player",
           "accountant",
+          "basketball player",
           "businessperson"
         ],
         "education": [

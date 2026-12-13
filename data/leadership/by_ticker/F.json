@@ -1,6 +1,6 @@
 {
   "ticker": "F",
-  "fetchedAt": "2026-11-22T15:17:35.119607Z",
+  "fetchedAt": "2026-12-13T22:10:22.416855Z",
   "people": [
     {
       "qid": "Q18921712",
@@ -10,16 +10,16 @@
       "career": {
         "qid": "Q18921712",
         "name": "Jim Farley",
-        "dateOfBirth": "1962-06-01",
+        "dateOfBirth": "1962-06-10",
         "birthPlace": "Argentina",
         "image": null,
         "occupations": [
-          "businessperson",
-          "business executive"
+          "business executive",
+          "businessperson"
         ],
         "education": [
-          "Georgetown University",
-          "University of California, Los Angeles"
+          "University of California, Los Angeles",
+          "Georgetown University"
         ],
         "employers": [
           {
@@ -139,8 +139,8 @@
           "businessperson"
         ],
         "education": [
-          "Stanford University",
-          "Harvard Business School"
+          "Harvard Business School",
+          "Stanford University"
         ],
         "employers": [],
         "positions": []
@@ -159,8 +159,8 @@
         "image": null,
         "occupations": [],
         "education": [
-          "Harvard University",
-          "Dartmouth College"
+          "Dartmouth College",
+          "Harvard University"
         ],
         "employers": [],
         "positions": []
@@ -239,16 +239,16 @@
       "career": {
         "qid": "Q18921712",
         "name": "Jim Farley",
-        "dateOfBirth": "1962-06-01",
+        "dateOfBirth": "1962-06-10",
         "birthPlace": "Argentina",
         "image": null,
         "occupations": [
-          "businessperson",
-          "business executive"
+          "business executive",
+          "businessperson"
         ],
         "education": [
-          "Georgetown University",
-          "University of California, Los Angeles"
+          "University of California, Los Angeles",
+          "Georgetown University"
         ],
         "employers": [
           {
@@ -344,8 +344,8 @@
           "businessperson"
         ],
         "education": [
-          "Princeton University",
           "Harvard Business School",
+          "Princeton University",
           "Harvard University"
         ],
         "employers": [],
@@ -367,11 +367,11 @@
           "business executive"
         ],
         "education": [
+          "University of Oxford",
+          "Harvard College",
           "Yale School of Management",
           "Hotchkiss School",
           "Yale Law School",
-          "Harvard College",
-          "University of Oxford",
           "Harvard University"
         ],
         "employers": [
@@ -399,9 +399,9 @@
           "diplomat"
         ],
         "education": [
-          "Stanford University",
           "Hollywood High School",
-          "Yale Law School"
+          "Yale Law School",
+          "Stanford University"
         ],
         "employers": [
           {
@@ -484,11 +484,10 @@
         "birthPlace": "Palo Alto",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ambassador%20Jon%20Huntsman.jpg",
         "occupations": [
+          "governor",
           "diplomat",
-          "missionary",
-          "governor",
           "ambassador",
-          "governor",
+          "missionary",
           "politician"
         ],
         "education": [

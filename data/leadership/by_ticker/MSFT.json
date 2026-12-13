@@ -1,6 +1,6 @@
 {
   "ticker": "MSFT",
-  "fetchedAt": "2026-11-22T15:17:35.141584Z",
+  "fetchedAt": "2026-12-13T22:10:22.432689Z",
   "people": [
     {
       "qid": "Q7426870",
@@ -18,8 +18,8 @@
           "electrotechnician",
           "chief executive officer",
           "entrepreneur",
-          "engineer",
-          "computer scientist"
+          "computer scientist",
+          "engineer"
         ],
         "education": [
           "Manipal Academy of Higher Education",
@@ -103,12 +103,22 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "manager",
+          "business executive",
           "accountant",
-          "business executive"
+          "manager"
         ],
         "education": [],
         "employers": [
+          {
+            "company": "Procter & Gamble",
+            "start": "1994-01-01",
+            "end": "2013-01-01"
+          },
+          {
+            "company": "Dick's Sporting Goods",
+            "start": "2015-08-01",
+            "end": "2016-08-01"
+          },
           {
             "company": "Gap Inc.",
             "start": "2017-01-01",
@@ -123,16 +133,6 @@
             "company": "Kraft Foods Group",
             "start": "2013-09-01",
             "end": "2015-05-01"
-          },
-          {
-            "company": "Procter & Gamble",
-            "start": "1994-01-01",
-            "end": "2013-01-01"
-          },
-          {
-            "company": "Dick's Sporting Goods",
-            "start": "2015-08-01",
-            "end": "2016-08-01"
           }
         ],
         "positions": [
@@ -196,8 +196,8 @@
         "birthPlace": "Barrow-in-Furness",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Emma%20Walmsley%20at%20The%20Francis%20Crick%20Institute%20%28cropped%29.jpg",
         "occupations": [
-          "businessperson",
-          "executive"
+          "executive",
+          "businessperson"
         ],
         "education": [
           "St Swithun's School",
@@ -233,7 +233,7 @@
       "career": {
         "qid": "Q6262563",
         "name": "John W. Stanton",
-        "dateOfBirth": null,
+        "dateOfBirth": "1955-01-01",
         "birthPlace": null,
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/2009%20Secretary%20of%20State%27s%20Award%20for%20Corporate%20Excellence.jpg",
         "occupations": [
@@ -308,10 +308,10 @@
           "consultant",
           "podcaster",
           "financier",
-          "entrepreneur",
-          "writer",
           "investor",
-          "businessperson"
+          "businessperson",
+          "entrepreneur",
+          "writer"
         ],
         "education": [
           "Stanford University",
@@ -353,8 +353,8 @@
           "businessperson"
         ],
         "education": [
-          "Cornell University",
-          "Princeton University"
+          "Princeton University",
+          "Cornell University"
         ],
         "employers": [],
         "positions": []
@@ -399,8 +399,8 @@
           "electrotechnician",
           "chief executive officer",
           "entrepreneur",
-          "engineer",
-          "computer scientist"
+          "computer scientist",
+          "engineer"
         ],
         "education": [
           "Manipal Academy of Higher Education",
@@ -443,25 +443,25 @@
         "birthPlace": "Seattle",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Paul%20G.%20Allen%20%28cropped%29.jpg",
         "occupations": [
-          "programmer",
-          "inventor",
           "film producer",
           "philanthropist",
           "art collector",
           "co-founder",
-          "musician",
-          "investor",
-          "record producer",
+          "programmer",
           "television producer",
-          "composer",
+          "investor",
+          "inventor",
+          "musician",
+          "record producer",
           "entrepreneur",
+          "composer",
           "computer scientist",
           "businessperson"
         ],
         "education": [
+          "Harvard University",
           "Lakeside School",
-          "Washington State University",
-          "Harvard University"
+          "Washington State University"
         ],
         "employers": [
           {

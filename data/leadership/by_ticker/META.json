@@ -1,6 +1,6 @@
 {
   "ticker": "META",
-  "fetchedAt": "2026-11-22T15:17:35.138633Z",
+  "fetchedAt": "2026-12-13T22:10:22.430955Z",
   "people": [
     {
       "qid": "Q36215",
@@ -14,12 +14,12 @@
         "birthPlace": "White Plains",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Mark%20Zuckerberg%20%282025%29%20%28cropped%29.jpg",
         "occupations": [
-          "programmer",
-          "philanthropist",
           "patron of the arts",
+          "philanthropist",
+          "programmer",
           "computer scientist",
-          "chief executive officer",
-          "entrepreneur"
+          "entrepreneur",
+          "chief executive officer"
         ],
         "education": [
           "Mercy University",
@@ -58,8 +58,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "businessperson",
-          "board member"
+          "board member",
+          "businessperson"
         ],
         "education": [
           "Columbia Business School",
@@ -132,8 +132,8 @@
           "businessperson"
         ],
         "education": [
-          "Lynbrook High School",
-          "Harvard University"
+          "Harvard University",
+          "Lynbrook High School"
         ],
         "employers": [
           {
@@ -175,11 +175,6 @@
             "end": null
           },
           {
-            "company": "Integrated Circuit Systems",
-            "start": "1994-01-01",
-            "end": "2005-01-01"
-          },
-          {
             "company": "Commodore International",
             "start": "1992-01-01",
             "end": "1994-01-01"
@@ -193,6 +188,11 @@
             "company": "General Motors",
             "start": null,
             "end": null
+          },
+          {
+            "company": "Integrated Circuit Systems",
+            "start": "1994-01-01",
+            "end": "2005-01-01"
           }
         ],
         "positions": [
@@ -282,8 +282,8 @@
         "birthPlace": "Acton",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Drew%20Houston.jpg",
         "occupations": [
-          "entrepreneur",
-          "computer scientist"
+          "computer scientist",
+          "entrepreneur"
         ],
         "education": [
           "Massachusetts Institute of Technology",
@@ -312,8 +312,8 @@
         "birthPlace": "Logan",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Robert%20Kimmitt%2C%20official%20Treasury%20photo.jpg",
         "occupations": [
-          "politician",
-          "diplomat"
+          "diplomat",
+          "politician"
         ],
         "education": [
           "Georgetown University Law Center",
@@ -360,12 +360,12 @@
         "birthPlace": "Frankfurt",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Peter%20Thiel%20by%20Gage%20Skidmore.jpg",
         "occupations": [
+          "manager",
+          "entrepreneur",
           "banker",
           "investor",
-          "entrepreneur",
-          "manager",
-          "writer",
-          "computer scientist"
+          "computer scientist",
+          "writer"
         ],
         "education": [
           "Stanford Law School",
@@ -407,9 +407,9 @@
         "birthPlace": "Washington, D.C.",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Sheryl%20Sandberg%20WEF%202013%20%28crop%20by%20James%20Tamim%29.jpg",
         "occupations": [
-          "executive",
           "economist",
           "computer scientist",
+          "executive",
           "entrepreneur",
           "businessperson"
         ],
@@ -489,13 +489,13 @@
         "birthPlace": "Cedar Falls",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Marc%20Andreessen-9%20%28cropped%29.jpg",
         "occupations": [
-          "investor",
           "programmer",
           "venture capitalist",
-          "blogger",
           "software engineer",
-          "inventor",
+          "blogger",
+          "investor",
           "entrepreneur",
+          "inventor",
           "computer scientist",
           "engineer"
         ],
@@ -537,12 +537,12 @@
         "birthPlace": "White Plains",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Mark%20Zuckerberg%20%282025%29%20%28cropped%29.jpg",
         "occupations": [
-          "programmer",
-          "philanthropist",
           "patron of the arts",
+          "philanthropist",
+          "programmer",
           "computer scientist",
-          "chief executive officer",
-          "entrepreneur"
+          "entrepreneur",
+          "chief executive officer"
         ],
         "education": [
           "Mercy University",
@@ -609,12 +609,12 @@
         "birthPlace": "White Plains",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Mark%20Zuckerberg%20%282025%29%20%28cropped%29.jpg",
         "occupations": [
-          "programmer",
-          "philanthropist",
           "patron of the arts",
+          "philanthropist",
+          "programmer",
           "computer scientist",
-          "chief executive officer",
-          "entrepreneur"
+          "entrepreneur",
+          "chief executive officer"
         ],
         "education": [
           "Mercy University",

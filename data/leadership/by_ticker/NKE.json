@@ -1,6 +1,6 @@
 {
   "ticker": "NKE",
-  "fetchedAt": "2026-12-06T15:43:48.336419Z",
+  "fetchedAt": "2026-12-13T22:10:22.434450Z",
   "people": [
     {
       "qid": "Q130612644",
@@ -138,8 +138,8 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Travis%20Knight%20%2830000495292%29.jpg",
         "occupations": [
           "film director",
-          "rapper",
           "film producer",
+          "rapper",
           "chief executive officer",
           "animator"
         ],
@@ -200,8 +200,8 @@
           "financier"
         ],
         "education": [
-          "University of Chicago Laboratory Schools",
-          "Princeton University"
+          "Princeton University",
+          "University of Chicago Laboratory Schools"
         ],
         "employers": [],
         "positions": []
@@ -219,8 +219,8 @@
         "birthPlace": "Poughkeepsie",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Mark%20Parker%20-%20World%20Economic%20Forum%202008.jpg",
         "occupations": [
-          "entrepreneur",
-          "director"
+          "director",
+          "entrepreneur"
         ],
         "education": [
           "Westhill High School",
@@ -250,13 +250,13 @@
         "occupations": [
           "philanthropist",
           "entrepreneur",
-          "writer",
-          "businessperson"
+          "businessperson",
+          "writer"
         ],
         "education": [
-          "Stanford University",
           "Oregon State University",
           "University of Oregon",
+          "Stanford University",
           "Charles H. Lundquist College of Business",
           "Cleveland High School"
         ],
@@ -285,8 +285,8 @@
           "entrepreneur"
         ],
         "education": [
-          "Stanford Graduate School of Business",
           "Dartmouth College",
+          "Stanford Graduate School of Business",
           "Stanford University"
         ],
         "employers": [
@@ -311,30 +311,30 @@
         "birthPlace": "Mobile",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Tim%20Cook%20in%20New%20York%20City%20-%202026%20%28cropped%29.jpg",
         "occupations": [
-          "presenter",
-          "manager",
           "chief executive officer",
-          "businessperson",
+          "presenter",
           "computer scientist",
-          "engineer"
+          "manager",
+          "engineer",
+          "businessperson"
         ],
         "education": [
-          "Auburn University",
-          "Duke University",
           "Rostrevor College",
           "Robertsdale High School",
-          "Fuqua School of Business"
+          "Fuqua School of Business",
+          "Auburn University",
+          "Duke University"
         ],
         "employers": [
-          {
-            "company": "IBM",
-            "start": "1982-01-01",
-            "end": "1994-01-01"
-          },
           {
             "company": "Apple Inc.",
             "start": "1998-01-01",
             "end": null
+          },
+          {
+            "company": "IBM",
+            "start": "1982-01-01",
+            "end": "1994-01-01"
           }
         ],
         "positions": [
@@ -361,13 +361,13 @@
         "occupations": [
           "philanthropist",
           "entrepreneur",
-          "writer",
-          "businessperson"
+          "businessperson",
+          "writer"
         ],
         "education": [
-          "Stanford University",
           "Oregon State University",
           "University of Oregon",
+          "Stanford University",
           "Charles H. Lundquist College of Business",
           "Cleveland High School"
         ],

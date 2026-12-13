@@ -1,6 +1,6 @@
 {
   "ticker": "ABBV",
-  "fetchedAt": "2026-11-22T15:17:35.090427Z",
+  "fetchedAt": "2026-12-13T22:10:22.395875Z",
   "people": [
     {
       "qid": "Q125257078",
@@ -164,7 +164,7 @@
       "career": {
         "qid": "Q5569148",
         "name": "Glenn Tilton",
-        "dateOfBirth": "1948-01-01",
+        "dateOfBirth": "1948-04-01",
         "birthPlace": null,
         "image": null,
         "occupations": [
@@ -447,9 +447,9 @@
           "researcher"
         ],
         "education": [
+          "Pritzker School of Medicine",
           "University of California, San Francisco",
-          "Northwestern University",
-          "Pritzker School of Medicine"
+          "Northwestern University"
         ],
         "employers": [],
         "positions": [
@@ -508,9 +508,9 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "academic",
           "nephrologist",
-          "researcher"
+          "researcher",
+          "academic"
         ],
         "education": [
           "Yale School of Medicine"

@@ -1,6 +1,6 @@
 {
   "ticker": "WMT",
-  "fetchedAt": "2026-12-06T15:43:48.347346Z",
+  "fetchedAt": "2026-12-13T22:10:22.455304Z",
   "people": [
     {
       "qid": "Q16196595",
@@ -14,8 +14,8 @@
         "birthPlace": "Jonesboro",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Doug%20McMillon%20Profile%20Photo.png",
         "occupations": [
-          "entrepreneur",
-          "chief executive officer"
+          "chief executive officer",
+          "entrepreneur"
         ],
         "education": [
           "Sam M. Walton College of Business",
@@ -154,7 +154,7 @@
         "qid": "Q107434318",
         "name": "Sarah Friar",
         "dateOfBirth": "1972-12-24",
-        "birthPlace": null,
+        "birthPlace": "Sion Mills",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Sarah%20Friar%20MoneyConf%202018.jpg",
         "occupations": [
           "business executive"
@@ -259,8 +259,8 @@
         "birthPlace": "Jonesboro",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Doug%20McMillon%20Profile%20Photo.png",
         "occupations": [
-          "entrepreneur",
-          "chief executive officer"
+          "chief executive officer",
+          "entrepreneur"
         ],
         "education": [
           "Sam M. Walton College of Business",
@@ -283,8 +283,8 @@
         "birthPlace": "Hampton",
         "image": null,
         "occupations": [
-          "chief executive officer",
-          "businessperson"
+          "businessperson",
+          "chief executive officer"
         ],
         "education": [
           "Cox School of Business",
@@ -315,13 +315,7 @@
           "United States Naval Academy",
           "University of Virginia"
         ],
-        "employers": [
-          {
-            "company": "Wake Forest University",
-            "start": null,
-            "end": null
-          }
-        ],
+        "employers": [],
         "positions": []
       }
     },
