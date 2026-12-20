@@ -1,6 +1,6 @@
 {
   "ticker": "UNH",
-  "fetchedAt": "2026-12-13T22:10:22.451305Z",
+  "fetchedAt": "2026-12-20T12:07:38.089727Z",
   "people": [
     {
       "qid": "Q18121649",
@@ -22,16 +22,6 @@
         ],
         "employers": [
           {
-            "company": "Optum",
-            "start": "2018-03-01",
-            "end": "2021-02-01"
-          },
-          {
-            "company": "UnitedHealth Group",
-            "start": "2021-02-04",
-            "end": "2025-05-13"
-          },
-          {
             "company": "University of Nottingham",
             "start": null,
             "end": null
@@ -40,6 +30,16 @@
             "company": "GSK",
             "start": "1985-01-01",
             "end": "2017-01-01"
+          },
+          {
+            "company": "Optum",
+            "start": "2018-03-01",
+            "end": "2021-02-01"
+          },
+          {
+            "company": "UnitedHealth Group",
+            "start": "2021-02-04",
+            "end": "2025-05-13"
           }
         ],
         "positions": [
@@ -163,8 +163,8 @@
         "image": null,
         "occupations": [],
         "education": [
-          "University of Pennsylvania",
-          "University of Chicago"
+          "University of Chicago",
+          "University of Pennsylvania"
         ],
         "employers": [],
         "positions": [
@@ -242,9 +242,9 @@
         "birthPlace": "Macon",
         "image": null,
         "occupations": [
-          "scientist",
           "obstetrician",
           "gynecologist",
+          "scientist",
           "physician"
         ],
         "education": [
@@ -328,16 +328,6 @@
         ],
         "employers": [
           {
-            "company": "Optum",
-            "start": "2018-03-01",
-            "end": "2021-02-01"
-          },
-          {
-            "company": "UnitedHealth Group",
-            "start": "2021-02-04",
-            "end": "2025-05-13"
-          },
-          {
             "company": "University of Nottingham",
             "start": null,
             "end": null
@@ -346,6 +336,16 @@
             "company": "GSK",
             "start": "1985-01-01",
             "end": "2017-01-01"
+          },
+          {
+            "company": "Optum",
+            "start": "2018-03-01",
+            "end": "2021-02-01"
+          },
+          {
+            "company": "UnitedHealth Group",
+            "start": "2021-02-04",
+            "end": "2025-05-13"
           }
         ],
         "positions": [
@@ -417,8 +417,8 @@
         "birthPlace": "Elmira",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Charlie%20Baker%20official%20photo%20%28cropped%29.jpg",
         "occupations": [
-          "businessperson",
           "politician",
+          "businessperson",
           "governor"
         ],
         "education": [

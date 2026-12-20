@@ -1,29 +1,7 @@
 {
   "ticker": "RTX",
-  "fetchedAt": "2026-12-13T22:10:22.442779Z",
+  "fetchedAt": "2026-12-20T12:07:38.085586Z",
   "people": [
-    {
-      "qid": "Q28922190",
-      "name": "Greg Hayes",
-      "role_at_company": "Chief Executive Officer",
-      "source_field": "executives",
-      "career": {
-        "qid": "Q28922190",
-        "name": "Greg Hayes",
-        "dateOfBirth": "1965-01-01",
-        "birthPlace": "United States",
-        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Gregory-j-hayes-by-bill-cramer.jpg",
-        "occupations": [
-          "manager"
-        ],
-        "education": [
-          "Mitchell E. Daniels, Jr. School of Business",
-          "Purdue University"
-        ],
-        "employers": [],
-        "positions": []
-      }
-    },
     {
       "qid": "Q109771426",
       "name": "Brian Rogers",
@@ -80,8 +58,8 @@
         "birthPlace": "Dubuque",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ortberg-Senate%20%28cropped%29.png",
         "occupations": [
-          "board member",
-          "businessperson"
+          "businessperson",
+          "board member"
         ],
         "education": [
           "University of Iowa"
@@ -145,28 +123,6 @@
         ],
         "education": [
           "University of Chicago"
-        ],
-        "employers": [],
-        "positions": []
-      }
-    },
-    {
-      "qid": "Q28922190",
-      "name": "Greg Hayes",
-      "role_at_company": "Board Member",
-      "source_field": "board",
-      "career": {
-        "qid": "Q28922190",
-        "name": "Greg Hayes",
-        "dateOfBirth": "1965-01-01",
-        "birthPlace": "United States",
-        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Gregory-j-hayes-by-bill-cramer.jpg",
-        "occupations": [
-          "manager"
-        ],
-        "education": [
-          "Mitchell E. Daniels, Jr. School of Business",
-          "Purdue University"
         ],
         "employers": [],
         "positions": []
@@ -242,17 +198,17 @@
         ],
         "employers": [
           {
+            "company": "United States Department of the Navy",
+            "start": null,
+            "end": null
+          },
+          {
             "company": "United States Department of Defense",
             "start": null,
             "end": null
           },
           {
             "company": "George Washington University",
-            "start": null,
-            "end": null
-          },
-          {
-            "company": "United States Department of the Navy",
             "start": null,
             "end": null
           }
@@ -323,8 +279,8 @@
         "birthPlace": "Coronado",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Admiral%20James%20A.%20Winnefeld%2C%20Jr.jpg",
         "occupations": [
-          "military officer",
           "admiral",
+          "military officer",
           "naval air force"
         ],
         "education": [

@@ -1,6 +1,6 @@
 {
   "ticker": "WMT",
-  "fetchedAt": "2026-12-13T22:10:22.455304Z",
+  "fetchedAt": "2026-12-20T12:07:38.091846Z",
   "people": [
     {
       "qid": "Q16196595",
@@ -41,8 +41,8 @@
           "chairperson"
         ],
         "education": [
-          "Stanford University",
           "Georgetown University",
+          "Stanford University",
           "San Marino High School"
         ],
         "employers": [],
@@ -94,11 +94,6 @@
         ],
         "employers": [
           {
-            "company": "Google",
-            "start": "1999-01-01",
-            "end": "2012-07-01"
-          },
-          {
             "company": "Lumi Labs",
             "start": "2017-07-01",
             "end": null
@@ -107,6 +102,11 @@
             "company": "Yahoo",
             "start": "2012-07-16",
             "end": "2017-06-01"
+          },
+          {
+            "company": "Google",
+            "start": "1999-01-01",
+            "end": "2012-07-01"
           }
         ],
         "positions": [
@@ -160,8 +160,8 @@
           "business executive"
         ],
         "education": [
-          "St Anne's College",
-          "Stanford University"
+          "Stanford University",
+          "St Anne's College"
         ],
         "employers": [],
         "positions": []
@@ -239,8 +239,8 @@
           "chairperson"
         ],
         "education": [
-          "Stanford University",
           "Georgetown University",
+          "Stanford University",
           "San Marino High School"
         ],
         "employers": [],
@@ -311,7 +311,9 @@
         ],
         "education": [
           "United States Naval Academy",
-          "University of Virginia"
+          "University of Virginia",
+          "Miami Coral Park High School",
+          "University of Virginia Darden School of Business"
         ],
         "employers": [],
         "positions": []
@@ -330,8 +332,8 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Cesar%20Conde%2C%20Univision%20President%20%28cropped%29.jpg",
         "occupations": [],
         "education": [
-          "The Wharton School",
-          "Harvard University"
+          "Harvard University",
+          "The Wharton School"
         ],
         "employers": [
           {
