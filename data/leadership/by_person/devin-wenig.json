@@ -7,15 +7,20 @@
   "occupations": [
     "business executive",
     "board member",
+    "lawyer",
     "chief executive officer",
-    "businessperson",
-    "lawyer"
+    "businessperson"
   ],
   "education": [
     "Union College",
     "Columbia Law School"
   ],
   "employers": [
+    {
+      "company": "Reuters",
+      "start": "2003-01-01",
+      "end": "2008-01-01"
+    },
     {
       "company": "Thomson Reuters",
       "start": "2008-01-01",
@@ -30,11 +35,6 @@
       "company": "eBay",
       "start": "2011-01-01",
       "end": "2019-01-01"
-    },
-    {
-      "company": "Reuters",
-      "start": "2003-01-01",
-      "end": "2008-01-01"
     }
   ],
   "positions": [],

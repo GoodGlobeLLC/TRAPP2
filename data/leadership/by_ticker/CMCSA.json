@@ -1,6 +1,6 @@
 {
   "ticker": "CMCSA",
-  "fetchedAt": "2026-12-13T22:10:22.407396Z",
+  "fetchedAt": "2026-12-20T12:11:28.826911Z",
   "people": [
     {
       "qid": "Q4964404",
@@ -14,8 +14,8 @@
         "birthPlace": "Philadelphia",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Brian%20Roberts%20Comcast.jpg",
         "occupations": [
-          "businessperson",
-          "business executive"
+          "business executive",
+          "businessperson"
         ],
         "education": [
           "Germantown Academy",
@@ -101,11 +101,6 @@
         ],
         "employers": [
           {
-            "company": "Bright House Networks",
-            "start": null,
-            "end": null
-          },
-          {
             "company": "Advance Publications",
             "start": null,
             "end": null
@@ -117,6 +112,11 @@
           },
           {
             "company": "Syracuse University",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Bright House Networks",
             "start": null,
             "end": null
           }
@@ -140,8 +140,8 @@
         ],
         "education": [
           "London School of Economics and Political Science",
-          "Stanford University",
-          "Harvard Business School"
+          "Harvard Business School",
+          "Stanford University"
         ],
         "employers": [],
         "positions": []
@@ -288,8 +288,8 @@
         "birthPlace": "Philadelphia",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Brian%20Roberts%20Comcast.jpg",
         "occupations": [
-          "businessperson",
-          "business executive"
+          "business executive",
+          "businessperson"
         ],
         "education": [
           "Germantown Academy",

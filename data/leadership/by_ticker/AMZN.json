@@ -1,6 +1,6 @@
 {
   "ticker": "AMZN",
-  "fetchedAt": "2026-12-13T22:10:22.399933Z",
+  "fetchedAt": "2026-12-20T12:11:28.822788Z",
   "people": [
     {
       "qid": "Q41812531",
@@ -17,9 +17,9 @@
           "business executive"
         ],
         "education": [
-          "Scarsdale High School",
           "Harvard Business School",
-          "Harvard University"
+          "Harvard University",
+          "Scarsdale High School"
         ],
         "employers": [
           {
@@ -57,9 +57,9 @@
         "occupations": [
           "programmer",
           "commercial astronaut",
-          "business oligarch",
           "entrepreneur",
-          "computer scientist"
+          "computer scientist",
+          "business oligarch"
         ],
         "education": [
           "Miami Palmetto High School",
@@ -67,11 +67,6 @@
           "River Oaks Elementary School"
         ],
         "employers": [
-          {
-            "company": "First International Telecom",
-            "start": null,
-            "end": null
-          },
           {
             "company": "D.E. Shaw",
             "start": "1990-01-01",
@@ -86,6 +81,11 @@
             "company": "Bankers Trust",
             "start": "1988-01-01",
             "end": "1990-01-01"
+          },
+          {
+            "company": "First International Telecom",
+            "start": null,
+            "end": null
           }
         ],
         "positions": [
@@ -144,9 +144,9 @@
         "birthPlace": "Syracuse",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/General%20Keith%20B.%20Alexander%20in%20service%20uniform.jpg",
         "occupations": [
+          "intelligence officer",
           "spy",
-          "soldier",
-          "intelligence officer"
+          "soldier"
         ],
         "education": [
           "Naval Postgraduate School",
@@ -184,11 +184,11 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
+          "university teacher",
+          "academic",
           "executive",
           "dean",
-          "university teacher",
-          "computer scientist",
-          "academic"
+          "computer scientist"
         ],
         "education": [
           "University of Michigan",
@@ -250,9 +250,9 @@
           "business executive"
         ],
         "education": [
-          "Scarsdale High School",
           "Harvard Business School",
-          "Harvard University"
+          "Harvard University",
+          "Scarsdale High School"
         ],
         "employers": [
           {
@@ -399,9 +399,9 @@
         "occupations": [
           "programmer",
           "commercial astronaut",
-          "business oligarch",
           "entrepreneur",
-          "computer scientist"
+          "computer scientist",
+          "business oligarch"
         ],
         "education": [
           "Miami Palmetto High School",
@@ -409,11 +409,6 @@
           "River Oaks Elementary School"
         ],
         "employers": [
-          {
-            "company": "First International Telecom",
-            "start": null,
-            "end": null
-          },
           {
             "company": "D.E. Shaw",
             "start": "1990-01-01",
@@ -428,6 +423,11 @@
             "company": "Bankers Trust",
             "start": "1988-01-01",
             "end": "1990-01-01"
+          },
+          {
+            "company": "First International Telecom",
+            "start": null,
+            "end": null
           }
         ],
         "positions": [
@@ -475,22 +475,22 @@
             "end": "2018-01-01"
           },
           {
-            "company": "Motorola",
-            "start": null,
-            "end": null
-          },
-          {
-            "company": "Johnson & Johnson",
-            "start": null,
-            "end": null
-          },
-          {
             "company": "Boston Consulting Group",
             "start": null,
             "end": null
           },
           {
             "company": "ABB Group",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Motorola",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Johnson & Johnson",
             "start": null,
             "end": null
           },
@@ -591,9 +591,9 @@
         "occupations": [
           "programmer",
           "commercial astronaut",
-          "business oligarch",
           "entrepreneur",
-          "computer scientist"
+          "computer scientist",
+          "business oligarch"
         ],
         "education": [
           "Miami Palmetto High School",
@@ -601,11 +601,6 @@
           "River Oaks Elementary School"
         ],
         "employers": [
-          {
-            "company": "First International Telecom",
-            "start": null,
-            "end": null
-          },
           {
             "company": "D.E. Shaw",
             "start": "1990-01-01",
@@ -620,6 +615,11 @@
             "company": "Bankers Trust",
             "start": "1988-01-01",
             "end": "1990-01-01"
+          },
+          {
+            "company": "First International Telecom",
+            "start": null,
+            "end": null
           }
         ],
         "positions": [

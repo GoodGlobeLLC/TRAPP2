@@ -1,6 +1,6 @@
 {
   "ticker": "BA",
-  "fetchedAt": "2026-12-13T22:10:22.402327Z",
+  "fetchedAt": "2026-12-20T12:11:28.824200Z",
   "people": [
     {
       "qid": "Q104862847",
@@ -130,10 +130,10 @@
         "birthPlace": "Perth",
         "image": null,
         "occupations": [
-          "merchant",
           "cricketer",
-          "businessperson",
-          "engineer"
+          "merchant",
+          "engineer",
+          "businessperson"
         ],
         "education": [
           "Christ Church Grammar School",
@@ -243,9 +243,9 @@
         "image": null,
         "occupations": [
           "manager",
-          "university teacher",
           "economist",
-          "politician"
+          "politician",
+          "university teacher"
         ],
         "education": [
           "University of Glasgow",
@@ -274,8 +274,8 @@
         "birthPlace": "London",
         "image": null,
         "occupations": [
-          "businessperson",
-          "politician"
+          "politician",
+          "businessperson"
         ],
         "education": [
           "Haileybury and Imperial Service College",
@@ -331,8 +331,8 @@
         "birthPlace": "London",
         "image": null,
         "occupations": [
-          "businessperson",
-          "association football player"
+          "association football player",
+          "businessperson"
         ],
         "education": [
           "Westminster City School"

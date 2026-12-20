@@ -1,6 +1,6 @@
 {
   "ticker": "COST",
-  "fetchedAt": "2026-12-13T22:10:22.409138Z",
+  "fetchedAt": "2026-12-20T12:11:28.827916Z",
   "people": [
     {
       "qid": "Q114361370",
@@ -168,9 +168,9 @@
           "investor"
         ],
         "education": [
-          "Omaha Central High School",
           "California Institute of Technology",
           "Harvard Law School",
+          "Omaha Central High School",
           "University of Michigan College of Literature, Science, and the Arts"
         ],
         "employers": [
@@ -208,8 +208,8 @@
         "birthPlace": "Providence",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/HelenaFoulkes%20CROP.jpg",
         "occupations": [
-          "businessperson",
-          "politician"
+          "politician",
+          "businessperson"
         ],
         "education": [
           "Harvard Business School",
@@ -244,6 +244,12 @@
         ],
         "positions": [
           {
+            "title": "board of directors member",
+            "company": null,
+            "start": "2013-09-20",
+            "end": "2021-10-12"
+          },
+          {
             "title": "Governor of Rhode Island",
             "company": null,
             "start": "2027-01-05",
@@ -266,12 +272,6 @@
             "company": null,
             "start": "2023-08-16",
             "end": null
-          },
-          {
-            "title": "board of directors member",
-            "company": null,
-            "start": "2013-09-20",
-            "end": "2021-10-12"
           }
         ]
       }
@@ -288,8 +288,8 @@
         "birthPlace": "Wyandotte",
         "image": null,
         "occupations": [
-          "business executive",
-          "businessperson"
+          "businessperson",
+          "business executive"
         ],
         "education": [
           "Choate Rosemary Hall",
@@ -360,8 +360,8 @@
         "birthPlace": "Neptune Township",
         "image": null,
         "occupations": [
-          "businessperson",
-          "chief executive officer"
+          "chief executive officer",
+          "businessperson"
         ],
         "education": [
           "College of the Holy Cross"
@@ -443,8 +443,8 @@
         "image": null,
         "occupations": [
           "computer scientist",
-          "businessperson",
-          "chief executive officer"
+          "chief executive officer",
+          "businessperson"
         ],
         "education": [
           "Stanford University"

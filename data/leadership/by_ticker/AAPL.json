@@ -1,6 +1,6 @@
 {
   "ticker": "AAPL",
-  "fetchedAt": "2026-12-13T22:10:22.395447Z",
+  "fetchedAt": "2026-12-20T12:11:28.819762Z",
   "people": [
     {
       "qid": "Q265852",
@@ -14,12 +14,12 @@
         "birthPlace": "Mobile",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Tim%20Cook%20in%20New%20York%20City%20-%202026%20%28cropped%29.jpg",
         "occupations": [
-          "chief executive officer",
           "presenter",
-          "computer scientist",
           "manager",
-          "engineer",
-          "businessperson"
+          "businessperson",
+          "chief executive officer",
+          "computer scientist",
+          "engineer"
         ],
         "education": [
           "Rostrevor College",
@@ -62,8 +62,8 @@
         "birthPlace": "Seattle",
         "image": null,
         "occupations": [
-          "biochemist",
           "molecular biologist",
+          "biochemist",
           "businessperson"
         ],
         "education": [
@@ -177,24 +177,24 @@
         "birthPlace": "Washington, D.C.",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Al%20Gore%2C%20Vice%20President%20of%20the%20United%20States%2C%20official%20portrait%201994.jpg",
         "occupations": [
-          "financier",
-          "journalist",
-          "university teacher",
           "climate activist",
           "orator",
-          "environmentalist",
           "blogger",
+          "environmentalist",
+          "journalist",
+          "financier",
           "farmer",
-          "businessperson",
+          "university teacher",
           "politician",
+          "businessperson",
           "writer"
         ],
         "education": [
-          "Harvard College",
-          "Vanderbilt University",
           "Vanderbilt University Divinity School",
           "St. Albans School",
-          "Defense Information School"
+          "Defense Information School",
+          "Harvard College",
+          "Vanderbilt University"
         ],
         "employers": [
           {
@@ -241,16 +241,16 @@
             "end": "1987-01-03"
           },
           {
-            "title": "United States representative",
-            "company": null,
-            "start": "1979-01-03",
-            "end": "1981-01-03"
-          },
-          {
             "title": "United States senator",
             "company": null,
             "start": "1991-01-03",
             "end": "1993-01-02"
+          },
+          {
+            "title": "United States representative",
+            "company": null,
+            "start": "1977-01-03",
+            "end": "1979-01-03"
           },
           {
             "title": "United States representative",
@@ -261,8 +261,8 @@
           {
             "title": "United States representative",
             "company": null,
-            "start": "1977-01-03",
-            "end": "1979-01-03"
+            "start": "1979-01-03",
+            "end": "1981-01-03"
           }
         ]
       }
@@ -279,8 +279,8 @@
         "birthPlace": "Seattle",
         "image": null,
         "occupations": [
-          "biochemist",
           "molecular biologist",
+          "biochemist",
           "businessperson"
         ],
         "education": [
@@ -316,8 +316,8 @@
         "birthPlace": "Toronto",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Andrea%20Jung%202010.jpg",
         "occupations": [
-          "businessperson",
-          "linguist"
+          "linguist",
+          "businessperson"
         ],
         "education": [
           "Princeton University"
@@ -351,12 +351,12 @@
         "birthPlace": "San Jose",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Steve%20Wozniak.jpg",
         "occupations": [
-          "computer scientist",
           "programmer",
-          "engineer",
           "electronics technician",
           "inventor",
           "entrepreneur",
+          "engineer",
+          "computer scientist",
           "businessperson",
           "teacher",
           "actor"
@@ -365,8 +365,8 @@
           "University of Colorado",
           "De Anza College",
           "University of Colorado Boulder",
-          "University of California, Berkeley",
-          "Homestead High School"
+          "Homestead High School",
+          "University of California, Berkeley"
         ],
         "employers": [
           {
@@ -407,14 +407,14 @@
         "occupations": [
           "technology entrepreneur",
           "designer",
-          "film producer",
-          "founder",
           "financier",
+          "founder",
+          "film producer",
+          "computer scientist",
           "general manager",
           "executive producer",
           "entrepreneur",
-          "inventor",
-          "computer scientist"
+          "inventor"
         ],
         "education": [
           "Homestead High School",
