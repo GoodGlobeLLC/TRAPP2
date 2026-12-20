@@ -1,6 +1,6 @@
 {
   "ticker": "V",
-  "fetchedAt": "2026-12-13T22:10:22.452461Z",
+  "fetchedAt": "2026-12-20T12:07:38.090323Z",
   "people": [
     {
       "qid": "Q114837486",
@@ -60,8 +60,8 @@
         "birthPlace": "Bronxville",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Alfred%20F.%20Kelly%20Jr.%20at%20the%202023%20US-Canada%20Summit%20%2852806435722%29%20%28cropped%29.jpg",
         "occupations": [
-          "businessperson",
-          "business executive"
+          "business executive",
+          "businessperson"
         ],
         "education": [],
         "employers": [],
@@ -140,8 +140,8 @@
         "birthPlace": "Bronxville",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Alfred%20F.%20Kelly%20Jr.%20at%20the%202023%20US-Canada%20Summit%20%2852806435722%29%20%28cropped%29.jpg",
         "occupations": [
-          "businessperson",
-          "business executive"
+          "business executive",
+          "businessperson"
         ],
         "education": [],
         "employers": [],
@@ -222,22 +222,12 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "business executive",
           "accountant",
-          "manager"
+          "manager",
+          "business executive"
         ],
         "education": [],
         "employers": [
-          {
-            "company": "Procter & Gamble",
-            "start": "1994-01-01",
-            "end": "2013-01-01"
-          },
-          {
-            "company": "Dick's Sporting Goods",
-            "start": "2015-08-01",
-            "end": "2016-08-01"
-          },
           {
             "company": "Gap Inc.",
             "start": "2017-01-01",
@@ -252,6 +242,16 @@
             "company": "Kraft Foods Group",
             "start": "2013-09-01",
             "end": "2015-05-01"
+          },
+          {
+            "company": "Procter & Gamble",
+            "start": "1994-01-01",
+            "end": "2013-01-01"
+          },
+          {
+            "company": "Dick's Sporting Goods",
+            "start": "2015-08-01",
+            "end": "2016-08-01"
           }
         ],
         "positions": [
@@ -276,9 +276,9 @@
         "birthPlace": "Barcelona",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ramon%20Laguarta.jpg",
         "occupations": [
-          "chief executive officer",
+          "businessperson",
           "chairperson",
-          "businessperson"
+          "chief executive officer"
         ],
         "education": [
           "Thunderbird School of Global Management",
@@ -288,11 +288,6 @@
         ],
         "employers": [
           {
-            "company": "Chupa Chups",
-            "start": null,
-            "end": "1996-01-01"
-          },
-          {
             "company": "PepsiCo",
             "start": "1996-01-01",
             "end": null
@@ -301,6 +296,11 @@
             "company": "SEAT",
             "start": null,
             "end": null
+          },
+          {
+            "company": "Chupa Chups",
+            "start": null,
+            "end": "1996-01-01"
           }
         ],
         "positions": [
@@ -465,6 +465,16 @@
         ],
         "employers": [
           {
+            "company": "PepsiCo",
+            "start": "1982-01-01",
+            "end": "1984-01-01"
+          },
+          {
+            "company": "Procter & Gamble",
+            "start": "1975-01-01",
+            "end": "1982-01-01"
+          },
+          {
             "company": "Kraft Foods Inc.",
             "start": "1995-01-01",
             "end": "2003-01-01"
@@ -478,16 +488,6 @@
             "company": "Nestl\u00e9",
             "start": "1984-01-01",
             "end": "1995-01-01"
-          },
-          {
-            "company": "PepsiCo",
-            "start": "1982-01-01",
-            "end": "1984-01-01"
-          },
-          {
-            "company": "Procter & Gamble",
-            "start": "1975-01-01",
-            "end": "1982-01-01"
           }
         ],
         "positions": [

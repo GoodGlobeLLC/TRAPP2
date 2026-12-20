@@ -1,6 +1,6 @@
 {
   "ticker": "ORCL",
-  "fetchedAt": "2026-12-13T22:10:22.436589Z",
+  "fetchedAt": "2026-12-20T12:07:38.082377Z",
   "people": [
     {
       "qid": "Q92759",
@@ -16,9 +16,9 @@
         "occupations": [
           "aircraft pilot",
           "entrepreneur",
-          "businessperson",
           "computer scientist",
-          "actor"
+          "actor",
+          "businessperson"
         ],
         "education": [
           "University of Chicago",
@@ -145,15 +145,15 @@
         "birthPlace": "Holon",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Safra%20Catz%202014%20%28cropped%29.jpg",
         "occupations": [
-          "businessperson",
           "banker",
+          "businessperson",
           "chief financial officer"
         ],
         "education": [
-          "The Wharton School",
           "Harvard Law School",
           "Brookline High School",
-          "University of Pennsylvania Carey Law School"
+          "University of Pennsylvania Carey Law School",
+          "The Wharton School"
         ],
         "employers": [
           {
@@ -219,12 +219,12 @@
         "birthPlace": "Monterey",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Leon%20Panetta%2C%20official%20DoD%20photo%20portrait%2C%202011.jpg",
         "occupations": [
+          "lawyer",
           "university teacher",
-          "jurist",
+          "Oberleutnant",
           "politician",
           "political scientist",
-          "jurist",
-          "lawyer"
+          "jurist"
         ],
         "education": [
           "Santa Clara University School of Law",
@@ -233,12 +233,12 @@
         ],
         "employers": [
           {
-            "company": "Central Intelligence Agency",
+            "company": "Santa Clara University",
             "start": null,
             "end": null
           },
           {
-            "company": "Santa Clara University",
+            "company": "Central Intelligence Agency",
             "start": null,
             "end": null
           }
@@ -299,6 +299,24 @@
             "end": "1993-01-03"
           },
           {
+            "title": "White House Chief of Staff",
+            "company": null,
+            "start": "1994-07-17",
+            "end": "1997-01-20"
+          },
+          {
+            "title": "Director of the Central Intelligence Agency",
+            "company": null,
+            "start": "2009-02-13",
+            "end": "2011-06-30"
+          },
+          {
+            "title": "United States representative",
+            "company": null,
+            "start": "1981-01-03",
+            "end": "1983-01-03"
+          },
+          {
             "title": "United States representative",
             "company": null,
             "start": "1977-01-03",
@@ -309,24 +327,6 @@
             "company": null,
             "start": "1993-01-21",
             "end": "1994-07-17"
-          },
-          {
-            "title": "Director of the Central Intelligence Agency",
-            "company": null,
-            "start": "2009-02-13",
-            "end": "2011-06-30"
-          },
-          {
-            "title": "White House Chief of Staff",
-            "company": null,
-            "start": "1994-07-17",
-            "end": "1997-01-20"
-          },
-          {
-            "title": "United States representative",
-            "company": null,
-            "start": "1981-01-03",
-            "end": "1983-01-03"
           }
         ]
       }
@@ -345,9 +345,9 @@
         "occupations": [
           "aircraft pilot",
           "entrepreneur",
-          "businessperson",
           "computer scientist",
-          "actor"
+          "actor",
+          "businessperson"
         ],
         "education": [
           "University of Chicago",
@@ -478,10 +478,10 @@
           "chief executive officer"
         ],
         "education": [
+          "Syracuse University",
           "Stanford University",
           "Rosary High School",
-          "Maharaja Sayajirao University of Baroda",
-          "Syracuse University"
+          "Maharaja Sayajirao University of Baroda"
         ],
         "employers": [
           {
@@ -549,9 +549,9 @@
           "businessperson"
         ],
         "education": [
-          "Harvard University",
           "Georgia Tech",
-          "Harvard Business School"
+          "Harvard Business School",
+          "Harvard University"
         ],
         "employers": [
           {
@@ -587,16 +587,6 @@
         ],
         "employers": [
           {
-            "company": "Adobe",
-            "start": null,
-            "end": null
-          },
-          {
-            "company": "Microsoft",
-            "start": "1983-01-01",
-            "end": "1987-01-01"
-          },
-          {
             "company": "Mattel",
             "start": "1980-01-01",
             "end": "1983-01-01"
@@ -605,6 +595,16 @@
             "company": "Claris",
             "start": null,
             "end": null
+          },
+          {
+            "company": "Adobe",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Microsoft",
+            "start": "1983-01-01",
+            "end": "1987-01-01"
           }
         ],
         "positions": [
@@ -629,11 +629,11 @@
         "birthPlace": "New York City",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Secretary%20Pompeo%20Participates%20in%20a%20Roundtable%20Discussion%20with%20Hoover%20Institute%20Fellows%20%2849380866856%29%20%28cropped%29.jpg",
         "occupations": [
-          "academic",
           "university teacher",
-          "writer",
+          "academic",
           "businessperson",
-          "economist"
+          "economist",
+          "writer"
         ],
         "education": [
           "University of California, Berkeley"
@@ -650,7 +650,7 @@
             "end": null
           },
           {
-            "company": "University of California, Berkeley",
+            "company": "Stanford University",
             "start": null,
             "end": null
           },
@@ -716,9 +716,9 @@
         "occupations": [
           "aircraft pilot",
           "entrepreneur",
-          "businessperson",
           "computer scientist",
-          "actor"
+          "actor",
+          "businessperson"
         ],
         "education": [
           "University of Chicago",
