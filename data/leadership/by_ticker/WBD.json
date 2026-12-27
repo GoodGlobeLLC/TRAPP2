@@ -1,6 +1,6 @@
 {
   "ticker": "WBD",
-  "fetchedAt": "2026-12-20T12:07:38.091207Z",
+  "fetchedAt": "2026-12-27T13:55:56.909626Z",
   "people": [
     {
       "qid": "Q4377226",
@@ -22,17 +22,17 @@
         ],
         "employers": [
           {
-            "company": "Warner Bros. Discovery",
-            "start": null,
-            "end": null
-          },
-          {
             "company": "NBCUniversal",
             "start": null,
             "end": null
           },
           {
             "company": "Discovery Channel",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Warner Bros. Discovery",
             "start": null,
             "end": null
           }

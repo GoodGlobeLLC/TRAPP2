@@ -28,6 +28,11 @@
       "end": null
     },
     {
+      "company": "Integrated Circuit Systems",
+      "start": "1994-01-01",
+      "end": "2005-01-01"
+    },
+    {
       "company": "Commodore International",
       "start": "1992-01-01",
       "end": "1994-01-01"
@@ -36,11 +41,6 @@
       "company": "PepsiCo",
       "start": null,
       "end": null
-    },
-    {
-      "company": "Integrated Circuit Systems",
-      "start": "1994-01-01",
-      "end": "2005-01-01"
     }
   ],
   "positions": [
@@ -53,6 +53,7 @@
   ],
   "currentTickers": [
     "AVGO",
-    "AVGO"
+    "AVGO",
+    "META"
   ]
 }

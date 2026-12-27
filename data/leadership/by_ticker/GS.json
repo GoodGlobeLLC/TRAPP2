@@ -1,6 +1,6 @@
 {
   "ticker": "GS",
-  "fetchedAt": "2026-12-20T12:11:28.833934Z",
+  "fetchedAt": "2026-12-27T13:55:56.866822Z",
   "people": [
     {
       "qid": "Q29641838",
@@ -52,12 +52,12 @@
         "occupations": [
           "academic",
           "investment banker",
-          "lawyer",
-          "businessperson"
+          "businessperson",
+          "lawyer"
         ],
         "education": [
-          "Harvard Law School",
           "Harvard Business School",
+          "Harvard Law School",
           "University of Oxford",
           "King's College, Lagos"
         ],
@@ -88,9 +88,9 @@
         "birthPlace": "La Grange",
         "image": null,
         "occupations": [
-          "director",
+          "businessperson",
           "computer scientist",
-          "businessperson"
+          "director"
         ],
         "education": [
           "SCU Leavey School of Business",
@@ -321,9 +321,9 @@
           "chief financial officer"
         ],
         "education": [
+          "Harvard Business School",
           "Union College",
           "Bronx High School of Science",
-          "Harvard Business School",
           "Harvard University"
         ],
         "employers": [
@@ -348,8 +348,8 @@
         "birthPlace": "Rajgarh",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Lakshmi%20Mittal%20LM.jpg",
         "occupations": [
-          "entrepreneur",
-          "businessperson"
+          "businessperson",
+          "entrepreneur"
         ],
         "education": [
           "Indian Institute of Social Welfare and Business Management",
@@ -401,8 +401,8 @@
           "university teacher"
         ],
         "education": [
-          "Concord Academy",
           "Bryn Mawr College",
+          "Concord Academy",
           "University of Pennsylvania",
           "Harvard University"
         ],

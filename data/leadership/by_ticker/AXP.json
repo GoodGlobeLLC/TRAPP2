@@ -1,6 +1,6 @@
 {
   "ticker": "AXP",
-  "fetchedAt": "2026-12-20T12:11:28.823930Z",
+  "fetchedAt": "2026-12-27T13:55:56.843423Z",
   "people": [
     {
       "qid": "Q52272598",
@@ -36,11 +36,11 @@
         "birthPlace": "Harrison",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Peter%20Chernin%20-%20World%20Economic%20Forum%20Annual%20Meeting%20Davos%202009.jpg",
         "occupations": [
+          "television producer",
           "film producer",
           "financier",
-          "television producer",
-          "businessperson",
-          "entrepreneur"
+          "entrepreneur",
+          "businessperson"
         ],
         "education": [
           "University of California, Berkeley"
@@ -169,10 +169,10 @@
         "occupations": [
           "blogger",
           "public figure",
-          "economist",
           "elector",
+          "politician",
           "governor",
-          "politician"
+          "economist"
         ],
         "education": [
           "Cedar High School",
@@ -213,10 +213,10 @@
         "birthPlace": "Chicago",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Charlene%20Barshefsky%20official%20portrait.jpg",
         "occupations": [
-          "diplomat",
           "businessperson",
-          "politician",
-          "lawyer"
+          "diplomat",
+          "lawyer",
+          "politician"
         ],
         "education": [
           "Von Steuben Metropolitan Science Center",
@@ -264,8 +264,8 @@
           "businessperson"
         ],
         "education": [
-          "Princeton University",
-          "Harvard Business School"
+          "Harvard Business School",
+          "Princeton University"
         ],
         "employers": [],
         "positions": []
@@ -396,9 +396,9 @@
         "education": [
           "Lafayette College",
           "King's College",
+          "University of Pennsylvania",
           "University of Pennsylvania Carey Law School",
-          "Strath Haven High School",
-          "University of Pennsylvania"
+          "Strath Haven High School"
         ],
         "employers": [
           {

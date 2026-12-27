@@ -1,6 +1,6 @@
 {
   "ticker": "AAPL",
-  "fetchedAt": "2026-12-20T12:11:28.819762Z",
+  "fetchedAt": "2026-12-27T13:55:56.834610Z",
   "people": [
     {
       "qid": "Q265852",
@@ -16,10 +16,10 @@
         "occupations": [
           "presenter",
           "manager",
-          "businessperson",
           "chief executive officer",
-          "computer scientist",
-          "engineer"
+          "engineer",
+          "businessperson",
+          "computer scientist"
         ],
         "education": [
           "Rostrevor College",
@@ -181,13 +181,13 @@
           "orator",
           "blogger",
           "environmentalist",
-          "journalist",
           "financier",
           "farmer",
-          "university teacher",
-          "politician",
+          "journalist",
+          "writer",
           "businessperson",
-          "writer"
+          "university teacher",
+          "politician"
         ],
         "education": [
           "Vanderbilt University Divinity School",
@@ -217,12 +217,6 @@
             "end": "1985-01-03"
           },
           {
-            "title": "United States senator",
-            "company": null,
-            "start": "1987-01-03",
-            "end": "1989-01-03"
-          },
-          {
             "title": "Vice President of the United States",
             "company": null,
             "start": "1993-01-20",
@@ -241,6 +235,12 @@
             "end": "1987-01-03"
           },
           {
+            "title": "United States representative",
+            "company": null,
+            "start": "1981-01-03",
+            "end": "1983-01-03"
+          },
+          {
             "title": "United States senator",
             "company": null,
             "start": "1991-01-03",
@@ -253,10 +253,10 @@
             "end": "1979-01-03"
           },
           {
-            "title": "United States representative",
+            "title": "United States senator",
             "company": null,
-            "start": "1981-01-03",
-            "end": "1983-01-03"
+            "start": "1987-01-03",
+            "end": "1989-01-03"
           },
           {
             "title": "United States representative",
@@ -316,8 +316,8 @@
         "birthPlace": "Toronto",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Andrea%20Jung%202010.jpg",
         "occupations": [
-          "linguist",
-          "businessperson"
+          "businessperson",
+          "linguist"
         ],
         "education": [
           "Princeton University"
@@ -370,17 +370,17 @@
         ],
         "employers": [
           {
-            "company": "Atari, Inc.",
-            "start": null,
-            "end": null
-          },
-          {
             "company": "Hewlett-Packard",
             "start": null,
             "end": null
           },
           {
             "company": "University of Technology Sydney",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Atari, Inc.",
             "start": null,
             "end": null
           },
@@ -405,16 +405,16 @@
         "birthPlace": "San Francisco",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Steve%20Jobs%20with%20red%20shawl%20edit.jpg",
         "occupations": [
-          "technology entrepreneur",
           "designer",
-          "financier",
-          "founder",
-          "film producer",
-          "computer scientist",
+          "technology entrepreneur",
           "general manager",
           "executive producer",
+          "founder",
+          "film producer",
+          "financier",
+          "inventor",
           "entrepreneur",
-          "inventor"
+          "computer scientist"
         ],
         "education": [
           "Homestead High School",
@@ -433,12 +433,12 @@
             "end": null
           },
           {
-            "company": "Apple Inc.",
+            "company": "Pixar",
             "start": null,
             "end": null
           },
           {
-            "company": "Pixar",
+            "company": "Apple Inc.",
             "start": null,
             "end": null
           }

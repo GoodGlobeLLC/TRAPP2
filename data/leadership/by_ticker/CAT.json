@@ -1,6 +1,6 @@
 {
   "ticker": "CAT",
-  "fetchedAt": "2026-12-20T12:11:28.826216Z",
+  "fetchedAt": "2026-12-27T13:55:56.848414Z",
   "people": [
     {
       "qid": "Q137168946",
@@ -82,8 +82,8 @@
         "image": null,
         "occupations": [],
         "education": [
-          "Kettering University",
-          "Massachusetts Institute of Technology"
+          "Massachusetts Institute of Technology",
+          "Kettering University"
         ],
         "employers": [],
         "positions": []
@@ -199,8 +199,8 @@
         "birthPlace": "Boston",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Mauricio%20Macri%20%26%20David%20W.%20MacLennan%20Davos%202018%20%28cropped%29.jpg",
         "occupations": [
-          "chief executive officer",
-          "businessperson"
+          "businessperson",
+          "chief executive officer"
         ],
         "education": [
           "Booth School of Business",
@@ -279,8 +279,8 @@
         "birthPlace": "Washington, D.C.",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Susan%20Schwab%2C%20USTR%20official%20photo.jpg",
         "occupations": [
-          "university teacher",
           "diplomat",
+          "university teacher",
           "politician"
         ],
         "education": [
@@ -314,9 +314,9 @@
         "occupations": [
           "adviser",
           "law clerk",
-          "lawyer",
           "prosecutor",
-          "politician"
+          "politician",
+          "lawyer"
         ],
         "education": [
           "Villanova University",

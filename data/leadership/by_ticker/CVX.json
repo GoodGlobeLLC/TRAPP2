@@ -1,6 +1,6 @@
 {
   "ticker": "CVX",
-  "fetchedAt": "2026-12-20T12:11:28.829245Z",
+  "fetchedAt": "2026-12-27T13:55:56.855474Z",
   "people": [
     {
       "qid": "Q48562446",
@@ -14,8 +14,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "engineer",
-          "chief executive officer"
+          "chief executive officer",
+          "engineer"
         ],
         "education": [
           "University of Colorado",
@@ -197,8 +197,8 @@
           "academic administrator"
         ],
         "education": [
-          "Princeton University",
-          "University of Southern California"
+          "University of Southern California",
+          "Princeton University"
         ],
         "employers": [
           {
@@ -264,8 +264,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "engineer",
-          "chief executive officer"
+          "chief executive officer",
+          "engineer"
         ],
         "education": [
           "University of Colorado",
@@ -354,10 +354,10 @@
           "military flight engineer"
         ],
         "education": [
-          "Bronx High School of Science",
-          "Franklin & Marshall College",
           "University of Pittsburgh",
           "University of Southern California",
+          "Bronx High School of Science",
+          "Franklin & Marshall College",
           "USC Viterbi School of Engineering"
         ],
         "employers": [
@@ -405,12 +405,12 @@
         ],
         "employers": [
           {
-            "company": "World Bank",
+            "company": "Goldman Sachs",
             "start": null,
             "end": null
           },
           {
-            "company": "Goldman Sachs",
+            "company": "World Bank",
             "start": null,
             "end": null
           }

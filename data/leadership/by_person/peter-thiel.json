@@ -5,11 +5,11 @@
   "birthPlace": "Frankfurt",
   "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Peter%20Thiel%20by%20Gage%20Skidmore.jpg",
   "occupations": [
-    "banker",
-    "manager",
-    "entrepreneur",
     "investor",
+    "manager",
+    "banker",
     "computer scientist",
+    "entrepreneur",
     "writer"
   ],
   "education": [
@@ -39,6 +39,7 @@
     }
   ],
   "currentTickers": [
+    "META",
     "PLTR",
     "PLTR"
   ]

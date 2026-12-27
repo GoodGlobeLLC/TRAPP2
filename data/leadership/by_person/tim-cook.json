@@ -7,10 +7,10 @@
   "occupations": [
     "presenter",
     "manager",
-    "businessperson",
     "chief executive officer",
-    "computer scientist",
-    "engineer"
+    "engineer",
+    "businessperson",
+    "computer scientist"
   ],
   "education": [
     "Rostrevor College",
@@ -40,6 +40,7 @@
     }
   ],
   "currentTickers": [
-    "AAPL"
+    "AAPL",
+    "NKE"
   ]
 }

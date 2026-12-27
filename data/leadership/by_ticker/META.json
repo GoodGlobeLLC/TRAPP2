@@ -1,6 +1,6 @@
 {
   "ticker": "META",
-  "fetchedAt": "2026-12-13T22:10:22.430955Z",
+  "fetchedAt": "2026-12-27T13:55:56.880069Z",
   "people": [
     {
       "qid": "Q36215",
@@ -12,12 +12,12 @@
         "name": "Mark Zuckerberg",
         "dateOfBirth": "1984-05-14",
         "birthPlace": "White Plains",
-        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Mark%20Zuckerberg%20%282025%29%20%28cropped%29.jpg",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/P20260929DT-1655%20%2855561811540%29%20%28cropped%202%29.jpg",
         "occupations": [
           "patron of the arts",
           "philanthropist",
-          "programmer",
           "computer scientist",
+          "programmer",
           "entrepreneur",
           "chief executive officer"
         ],
@@ -58,8 +58,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "board member",
-          "businessperson"
+          "businessperson",
+          "board member"
         ],
         "education": [
           "Columbia Business School",
@@ -128,12 +128,12 @@
         "birthPlace": "Nanjing",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/TechCrunch%20Disrupt%20NY%202016%20-%20Day%203%20%2826348657713%29.jpg",
         "occupations": [
-          "entrepreneur",
-          "businessperson"
+          "businessperson",
+          "entrepreneur"
         ],
         "education": [
-          "Harvard University",
-          "Lynbrook High School"
+          "Lynbrook High School",
+          "Harvard University"
         ],
         "employers": [
           {
@@ -175,16 +175,6 @@
             "end": null
           },
           {
-            "company": "Commodore International",
-            "start": "1992-01-01",
-            "end": "1994-01-01"
-          },
-          {
-            "company": "PepsiCo",
-            "start": null,
-            "end": null
-          },
-          {
             "company": "General Motors",
             "start": null,
             "end": null
@@ -193,6 +183,16 @@
             "company": "Integrated Circuit Systems",
             "start": "1994-01-01",
             "end": "2005-01-01"
+          },
+          {
+            "company": "Commodore International",
+            "start": "1992-01-01",
+            "end": "1994-01-01"
+          },
+          {
+            "company": "PepsiCo",
+            "start": null,
+            "end": null
           }
         ],
         "positions": [
@@ -312,8 +312,8 @@
         "birthPlace": "Logan",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Robert%20Kimmitt%2C%20official%20Treasury%20photo.jpg",
         "occupations": [
-          "diplomat",
-          "politician"
+          "politician",
+          "diplomat"
         ],
         "education": [
           "Georgetown University Law Center",
@@ -360,11 +360,11 @@
         "birthPlace": "Frankfurt",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Peter%20Thiel%20by%20Gage%20Skidmore.jpg",
         "occupations": [
-          "manager",
-          "entrepreneur",
-          "banker",
           "investor",
+          "manager",
+          "banker",
           "computer scientist",
+          "entrepreneur",
           "writer"
         ],
         "education": [
@@ -407,10 +407,10 @@
         "birthPlace": "Washington, D.C.",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Sheryl%20Sandberg%20WEF%202013%20%28crop%20by%20James%20Tamim%29.jpg",
         "occupations": [
-          "economist",
           "computer scientist",
           "executive",
           "entrepreneur",
+          "economist",
           "businessperson"
         ],
         "education": [
@@ -491,13 +491,13 @@
         "occupations": [
           "programmer",
           "venture capitalist",
-          "software engineer",
           "blogger",
+          "software engineer",
           "investor",
-          "entrepreneur",
           "inventor",
-          "computer scientist",
-          "engineer"
+          "entrepreneur",
+          "engineer",
+          "computer scientist"
         ],
         "education": [
           "New Lisbon High School",
@@ -535,12 +535,12 @@
         "name": "Mark Zuckerberg",
         "dateOfBirth": "1984-05-14",
         "birthPlace": "White Plains",
-        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Mark%20Zuckerberg%20%282025%29%20%28cropped%29.jpg",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/P20260929DT-1655%20%2855561811540%29%20%28cropped%202%29.jpg",
         "occupations": [
           "patron of the arts",
           "philanthropist",
-          "programmer",
           "computer scientist",
+          "programmer",
           "entrepreneur",
           "chief executive officer"
         ],
@@ -584,8 +584,8 @@
           "angel investor"
         ],
         "education": [
-          "Harvard Graduate School of Education",
-          "Harvard University"
+          "Harvard University",
+          "Harvard Graduate School of Education"
         ],
         "employers": [
           {
@@ -607,12 +607,12 @@
         "name": "Mark Zuckerberg",
         "dateOfBirth": "1984-05-14",
         "birthPlace": "White Plains",
-        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Mark%20Zuckerberg%20%282025%29%20%28cropped%29.jpg",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/P20260929DT-1655%20%2855561811540%29%20%28cropped%202%29.jpg",
         "occupations": [
           "patron of the arts",
           "philanthropist",
-          "programmer",
           "computer scientist",
+          "programmer",
           "entrepreneur",
           "chief executive officer"
         ],

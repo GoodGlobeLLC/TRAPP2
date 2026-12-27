@@ -1,6 +1,6 @@
 {
   "ticker": "UBER",
-  "fetchedAt": "2026-12-20T12:07:38.089347Z",
+  "fetchedAt": "2026-12-27T13:55:56.905191Z",
   "people": [
     {
       "qid": "Q5221979",
@@ -31,11 +31,6 @@
             "company": "Expedia Group",
             "start": "2004-01-01",
             "end": "2017-01-01"
-          },
-          {
-            "company": "People Incorporated",
-            "start": null,
-            "end": null
           },
           {
             "company": "Allen & Company",
@@ -83,9 +78,9 @@
         "birthPlace": "Burayda",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Yasir%20Al-Rumayyan%20Argentina%20v%20Spain%2019%20July%202026-285.jpg",
         "occupations": [
-          "sports executive",
+          "chairperson",
           "businessperson",
-          "chairperson"
+          "sports executive"
         ],
         "education": [
           "King Faisal University"
@@ -107,8 +102,8 @@
         "image": null,
         "occupations": [],
         "education": [
-          "Stanford Graduate School of Business",
-          "Yale University"
+          "Yale University",
+          "Stanford Graduate School of Business"
         ],
         "employers": [],
         "positions": []
@@ -193,9 +188,9 @@
           "lawyer"
         ],
         "education": [
-          "Harvard University",
           "Stanford Law School",
-          "Bellarmine College Preparatory"
+          "Bellarmine College Preparatory",
+          "Harvard University"
         ],
         "employers": [],
         "positions": [
@@ -244,8 +239,8 @@
           "investment banker"
         ],
         "education": [
-          "The Wharton School",
           "Harvard Business School",
+          "The Wharton School",
           "Harvard University"
         ],
         "employers": [
@@ -321,11 +316,6 @@
             "end": "2017-01-01"
           },
           {
-            "company": "People Incorporated",
-            "start": null,
-            "end": null
-          },
-          {
             "company": "Allen & Company",
             "start": "1991-01-01",
             "end": "1998-01-01"
@@ -352,8 +342,8 @@
         "education": [
           "Antioch Community High School",
           "Howard University",
-          "Harvard Business School",
           "Yale University",
+          "Harvard Business School",
           "Massachusetts Institute of Technology",
           "Harvard University"
         ],
