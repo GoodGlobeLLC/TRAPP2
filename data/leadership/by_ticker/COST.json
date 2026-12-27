@@ -208,24 +208,14 @@
         "birthPlace": "Providence",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/HelenaFoulkes%20CROP.jpg",
         "occupations": [
-          "politician",
-          "businessperson"
+          "businessperson",
+          "politician"
         ],
         "education": [
           "Harvard Business School",
           "Harvard College"
         ],
         "employers": [
-          {
-            "company": "Tiffany & Co.",
-            "start": null,
-            "end": null
-          },
-          {
-            "company": "CVS Health",
-            "start": null,
-            "end": null
-          },
           {
             "company": "Goldman Sachs",
             "start": null,
@@ -235,6 +225,16 @@
             "company": "Hudson's Bay Company",
             "start": "2018-02-19",
             "end": "2020-03-13"
+          },
+          {
+            "company": "Tiffany & Co.",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "CVS Health",
+            "start": null,
+            "end": null
           },
           {
             "company": "CVS Pharmacy",
@@ -360,8 +360,8 @@
         "birthPlace": "Neptune Township",
         "image": null,
         "occupations": [
-          "chief executive officer",
-          "businessperson"
+          "businessperson",
+          "chief executive officer"
         ],
         "education": [
           "College of the Holy Cross"

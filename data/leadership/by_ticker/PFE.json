@@ -14,9 +14,9 @@
         "birthPlace": "Thessaloniki",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Albert%20Bourla.jpg",
         "occupations": [
+          "executive",
           "business executive",
           "pharmacologist",
-          "executive",
           "veterinarian",
           "entrepreneur"
         ],
@@ -171,16 +171,6 @@
         ],
         "employers": [
           {
-            "company": "Bristol-Myers Squibb",
-            "start": null,
-            "end": null
-          },
-          {
-            "company": "Gates Foundation",
-            "start": null,
-            "end": null
-          },
-          {
             "company": "Genentech",
             "start": null,
             "end": null
@@ -192,6 +182,16 @@
           },
           {
             "company": "University of California, San Francisco",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Bristol-Myers Squibb",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Gates Foundation",
             "start": null,
             "end": null
           }
@@ -212,9 +212,9 @@
         "image": null,
         "occupations": [],
         "education": [
+          "University of Chicago",
           "Booth School of Business",
-          "Knox College",
-          "University of Chicago"
+          "Knox College"
         ],
         "employers": [],
         "positions": [
@@ -279,6 +279,7 @@
           "computer scientist"
         ],
         "education": [
+          "University of California, Berkeley",
           "Haas School of Business",
           "Osmania University",
           "Bowling Green State University",
@@ -319,9 +320,9 @@
           "university teacher"
         ],
         "education": [
+          "Horace Greeley High School",
           "Georgetown University",
-          "University of Rochester",
-          "Horace Greeley High School"
+          "University of Rochester"
         ],
         "employers": [
           {
@@ -369,9 +370,9 @@
         "birthPlace": "Thessaloniki",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Albert%20Bourla.jpg",
         "occupations": [
+          "executive",
           "business executive",
           "pharmacologist",
-          "executive",
           "veterinarian",
           "entrepreneur"
         ],
@@ -428,8 +429,8 @@
         "birthPlace": "East Brunswick",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Scott%20Gottlieb%20official%20portrait.jpg",
         "occupations": [
-          "politician",
-          "physician"
+          "physician",
+          "politician"
         ],
         "education": [
           "Icahn School of Medicine at Mount Sinai",

@@ -222,8 +222,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "accountant",
           "manager",
+          "accountant",
           "business executive"
         ],
         "education": [],
@@ -465,6 +465,11 @@
         ],
         "employers": [
           {
+            "company": "Nestl\u00e9",
+            "start": "1984-01-01",
+            "end": "1995-01-01"
+          },
+          {
             "company": "PepsiCo",
             "start": "1982-01-01",
             "end": "1984-01-01"
@@ -483,11 +488,6 @@
             "company": "Campbell's",
             "start": "2003-04-01",
             "end": "2018-05-01"
-          },
-          {
-            "company": "Nestl\u00e9",
-            "start": "1984-01-01",
-            "end": "1995-01-01"
           }
         ],
         "positions": [

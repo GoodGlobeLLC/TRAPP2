@@ -8,6 +8,7 @@
     "businessperson",
     "chief executive officer",
     "business executive",
+    "chief executive officer",
     "board member",
     "lawyer"
   ],
@@ -20,6 +21,11 @@
       "company": "Thomson Reuters",
       "start": "2008-01-01",
       "end": "2011-01-01"
+    },
+    {
+      "company": "Reuters",
+      "start": "2003-01-01",
+      "end": "2008-01-01"
     },
     {
       "company": "General Motors",
