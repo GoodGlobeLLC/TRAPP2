@@ -5,15 +5,15 @@
   "birthPlace": "San Francisco",
   "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Steve%20Jobs%20with%20red%20shawl%20edit.jpg",
   "occupations": [
-    "technology entrepreneur",
-    "designer",
-    "financier",
     "founder",
-    "film producer",
-    "computer scientist",
     "general manager",
     "executive producer",
+    "designer",
+    "film producer",
+    "technology entrepreneur",
+    "financier",
     "entrepreneur",
+    "computer scientist",
     "inventor"
   ],
   "education": [
@@ -33,12 +33,12 @@
       "end": null
     },
     {
-      "company": "Apple Inc.",
+      "company": "Pixar",
       "start": null,
       "end": null
     },
     {
-      "company": "Pixar",
+      "company": "Apple Inc.",
       "start": null,
       "end": null
     }

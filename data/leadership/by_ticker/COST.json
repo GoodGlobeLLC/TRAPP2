@@ -1,6 +1,6 @@
 {
   "ticker": "COST",
-  "fetchedAt": "2026-12-20T12:11:28.827916Z",
+  "fetchedAt": "2026-12-27T13:13:59.636297Z",
   "people": [
     {
       "qid": "Q114361370",
@@ -168,9 +168,9 @@
           "investor"
         ],
         "education": [
+          "Omaha Central High School",
           "California Institute of Technology",
           "Harvard Law School",
-          "Omaha Central High School",
           "University of Michigan College of Literature, Science, and the Arts"
         ],
         "employers": [
@@ -208,24 +208,14 @@
         "birthPlace": "Providence",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/HelenaFoulkes%20CROP.jpg",
         "occupations": [
-          "politician",
-          "businessperson"
+          "businessperson",
+          "politician"
         ],
         "education": [
           "Harvard Business School",
           "Harvard College"
         ],
         "employers": [
-          {
-            "company": "Tiffany & Co.",
-            "start": null,
-            "end": null
-          },
-          {
-            "company": "CVS Health",
-            "start": null,
-            "end": null
-          },
           {
             "company": "Goldman Sachs",
             "start": null,
@@ -235,6 +225,16 @@
             "company": "Hudson's Bay Company",
             "start": "2018-02-19",
             "end": "2020-03-13"
+          },
+          {
+            "company": "Tiffany & Co.",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "CVS Health",
+            "start": null,
+            "end": null
           },
           {
             "company": "CVS Pharmacy",
@@ -288,13 +288,13 @@
         "birthPlace": "Wyandotte",
         "image": null,
         "occupations": [
-          "businessperson",
-          "business executive"
+          "business executive",
+          "businessperson"
         ],
         "education": [
-          "Choate Rosemary Hall",
           "Harvard Business School",
-          "Harvard College"
+          "Harvard College",
+          "Choate Rosemary Hall"
         ],
         "employers": [],
         "positions": [
@@ -360,8 +360,8 @@
         "birthPlace": "Neptune Township",
         "image": null,
         "occupations": [
-          "chief executive officer",
-          "businessperson"
+          "businessperson",
+          "chief executive officer"
         ],
         "education": [
           "College of the Holy Cross"
