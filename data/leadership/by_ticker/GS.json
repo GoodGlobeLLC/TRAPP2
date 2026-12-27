@@ -1,6 +1,6 @@
 {
   "ticker": "GS",
-  "fetchedAt": "2026-12-20T12:11:28.833934Z",
+  "fetchedAt": "2026-12-27T13:13:59.650494Z",
   "people": [
     {
       "qid": "Q29641838",
@@ -52,14 +52,14 @@
         "occupations": [
           "academic",
           "investment banker",
-          "lawyer",
-          "businessperson"
+          "businessperson",
+          "lawyer"
         ],
         "education": [
-          "Harvard Law School",
           "Harvard Business School",
-          "University of Oxford",
-          "King's College, Lagos"
+          "Harvard Law School",
+          "King's College, Lagos",
+          "University of Oxford"
         ],
         "employers": [
           {
@@ -88,8 +88,8 @@
         "birthPlace": "La Grange",
         "image": null,
         "occupations": [
-          "director",
           "computer scientist",
+          "director",
           "businessperson"
         ],
         "education": [
@@ -181,8 +181,8 @@
         "image": null,
         "occupations": [],
         "education": [
-          "Harvard University",
-          "Yale Law School"
+          "Yale Law School",
+          "Harvard University"
         ],
         "employers": [],
         "positions": []
@@ -321,10 +321,10 @@
           "chief financial officer"
         ],
         "education": [
+          "Harvard University",
           "Union College",
           "Bronx High School of Science",
-          "Harvard Business School",
-          "Harvard University"
+          "Harvard Business School"
         ],
         "employers": [
           {
@@ -348,8 +348,8 @@
         "birthPlace": "Rajgarh",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Lakshmi%20Mittal%20LM.jpg",
         "occupations": [
-          "entrepreneur",
-          "businessperson"
+          "businessperson",
+          "entrepreneur"
         ],
         "education": [
           "Indian Institute of Social Welfare and Business Management",
@@ -401,9 +401,9 @@
           "university teacher"
         ],
         "education": [
-          "Concord Academy",
           "Bryn Mawr College",
           "University of Pennsylvania",
+          "Concord Academy",
           "Harvard University"
         ],
         "employers": [

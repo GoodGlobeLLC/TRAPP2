@@ -1,6 +1,6 @@
 {
   "ticker": "A",
-  "fetchedAt": "2026-12-20T12:11:28.819004Z",
+  "fetchedAt": "2026-12-27T13:13:59.618338Z",
   "people": [
     {
       "qid": "Q125453309",
@@ -104,16 +104,21 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "scientist",
           "oncologist",
-          "physician"
+          "physician",
+          "scientist"
         ],
         "education": [
+          "University of Chicago",
           "University of Detroit Jesuit High School and Academy",
-          "Pritzker School of Medicine",
-          "University of Chicago"
+          "Pritzker School of Medicine"
         ],
         "employers": [
+          {
+            "company": "Johns Hopkins University",
+            "start": "2019-01-01",
+            "end": null
+          },
           {
             "company": "American Cancer Society",
             "start": "2007-01-01",
@@ -123,11 +128,6 @@
             "company": "Emory University",
             "start": "2001-01-01",
             "end": "2018-01-01"
-          },
-          {
-            "company": "Johns Hopkins University",
-            "start": "2019-01-01",
-            "end": null
           }
         ],
         "positions": [
@@ -416,8 +416,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "computer scientist",
-          "business executive"
+          "business executive",
+          "computer scientist"
         ],
         "education": [],
         "employers": [
@@ -465,8 +465,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "business executive",
-          "physician"
+          "physician",
+          "business executive"
         ],
         "education": [
           "Lund University"
@@ -505,12 +505,12 @@
         "birthPlace": "Lynn",
         "image": null,
         "occupations": [
-          "biologist",
-          "business executive"
+          "business executive",
+          "biologist"
         ],
         "education": [
-          "University of Massachusetts",
-          "Cornell University"
+          "Cornell University",
+          "University of Massachusetts"
         ],
         "employers": [],
         "positions": [

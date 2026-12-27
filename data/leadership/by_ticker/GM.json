@@ -1,6 +1,6 @@
 {
   "ticker": "GM",
-  "fetchedAt": "2026-12-20T12:11:28.833209Z",
+  "fetchedAt": "2026-12-27T13:13:59.649150Z",
   "people": [
     {
       "qid": "Q6779013",
@@ -95,8 +95,8 @@
           "entrepreneur"
         ],
         "education": [
-          "Massachusetts Institute of Technology",
-          "Morgantown High School"
+          "Morgantown High School",
+          "Massachusetts Institute of Technology"
         ],
         "employers": [],
         "positions": []
@@ -117,9 +117,9 @@
           "businessperson"
         ],
         "education": [
-          "Harvard Business School",
           "University of Toronto",
           "University of California, Berkeley",
+          "Harvard Business School",
           "Harvard University"
         ],
         "employers": [
@@ -250,9 +250,9 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Dwenig.jpg",
         "occupations": [
           "business executive",
+          "chief executive officer",
           "board member",
           "lawyer",
-          "chief executive officer",
           "businessperson"
         ],
         "education": [
@@ -261,14 +261,14 @@
         ],
         "employers": [
           {
-            "company": "Reuters",
-            "start": "2003-01-01",
-            "end": "2008-01-01"
-          },
-          {
             "company": "Thomson Reuters",
             "start": "2008-01-01",
             "end": "2011-01-01"
+          },
+          {
+            "company": "Reuters",
+            "start": "2003-01-01",
+            "end": "2008-01-01"
           },
           {
             "company": "General Motors",
@@ -380,9 +380,9 @@
           "entrepreneur"
         ],
         "education": [
-          "Massachusetts Institute of Technology",
           "Poly Prep Country Day School",
-          "New York University Tandon School of Engineering"
+          "New York University Tandon School of Engineering",
+          "Massachusetts Institute of Technology"
         ],
         "employers": [],
         "positions": []
@@ -400,9 +400,9 @@
         "birthPlace": "Cold Spring Harbor",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Meg%20Whitman%2C%20U.S.%20Ambassador.jpg",
         "occupations": [
+          "entrepreneur",
           "politician",
-          "business executive",
-          "entrepreneur"
+          "business executive"
         ],
         "education": [
           "Cold Spring Harbor Jr./Sr. High School",
@@ -410,6 +410,26 @@
           "Princeton University"
         ],
         "employers": [
+          {
+            "company": "Hasbro",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Bain & Company",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Procter & Gamble",
+            "start": "1979-01-01",
+            "end": null
+          },
+          {
+            "company": "Quibi",
+            "start": null,
+            "end": null
+          },
           {
             "company": "Hewlett-Packard",
             "start": null,
@@ -429,29 +449,15 @@
             "company": "The Walt Disney Company",
             "start": null,
             "end": null
-          },
-          {
-            "company": "Quibi",
-            "start": null,
-            "end": null
-          },
-          {
-            "company": "Hasbro",
-            "start": null,
-            "end": null
-          },
-          {
-            "company": "Bain & Company",
-            "start": null,
-            "end": null
-          },
-          {
-            "company": "Procter & Gamble",
-            "start": "1979-01-01",
-            "end": null
           }
         ],
         "positions": [
+          {
+            "title": "general manager",
+            "company": null,
+            "start": "1997-01-01",
+            "end": null
+          },
           {
             "title": "chief executive officer",
             "company": null,
@@ -460,6 +466,12 @@
           },
           {
             "title": "consultant",
+            "company": null,
+            "start": null,
+            "end": null
+          },
+          {
+            "title": "founder",
             "company": null,
             "start": null,
             "end": null
@@ -477,12 +489,6 @@
             "end": null
           },
           {
-            "title": "general manager",
-            "company": null,
-            "start": "1997-01-01",
-            "end": null
-          },
-          {
             "title": "pr\u00e9sident-directeur g\u00e9n\u00e9ral",
             "company": null,
             "start": null,
@@ -490,12 +496,6 @@
           },
           {
             "title": "vice president",
-            "company": null,
-            "start": null,
-            "end": null
-          },
-          {
-            "title": "founder",
             "company": null,
             "start": null,
             "end": null
@@ -538,9 +538,9 @@
         "birthPlace": "Copenhagen",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/William%20S%20Knudsen.jpg",
         "occupations": [
-          "executive",
           "entrepreneur",
-          "businessperson"
+          "businessperson",
+          "executive"
         ],
         "education": [
           "Grosse Ile High School"
@@ -632,9 +632,9 @@
         "birthPlace": "Switzerland",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Joseph%20Jimenez%20at%20the%20World%20Economic%20Forum.jpg",
         "occupations": [
-          "entrepreneur",
+          "chief executive officer",
           "businessperson",
-          "chief executive officer"
+          "entrepreneur"
         ],
         "education": [
           "University of California, Berkeley",
