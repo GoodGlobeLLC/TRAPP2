@@ -1,6 +1,6 @@
 {
   "ticker": "TSLA",
-  "fetchedAt": "2026-12-20T12:07:38.088590Z",
+  "fetchedAt": "2026-12-27T13:30:16.391776Z",
   "people": [
     {
       "qid": "Q317521",
@@ -15,28 +15,38 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Elon%20Musk%20%2854816836217%29%20%28cropped%202%29%20%28b%29.jpg",
         "occupations": [
           "financier",
-          "programmer",
-          "philanthropist",
           "investor",
-          "dub actor",
           "technology entrepreneur",
+          "programmer",
+          "dub actor",
+          "philanthropist",
           "civil servant",
           "entrepreneur",
           "engineer",
           "politician"
         ],
         "education": [
+          "University of Pretoria",
           "Bryanston High School",
           "Waterkloof House Preparatory School",
           "Pretoria Boys High School",
-          "University of Pretoria",
           "University of Pennsylvania",
-          "Smith School of Business",
+          "Stanford University",
           "Queen's University",
           "The Wharton School",
-          "Stanford University"
+          "Smith School of Business"
         ],
         "employers": [
+          {
+            "company": "Department of Government Efficiency",
+            "start": "2025-01-20",
+            "end": "2025-05-30"
+          },
+          {
+            "company": "Neuralink",
+            "start": "2016-07-01",
+            "end": null
+          },
           {
             "company": "SolarCity",
             "start": null,
@@ -48,23 +58,13 @@
             "end": "2019-01-01"
           },
           {
-            "company": "Neuralink",
-            "start": "2016-07-01",
+            "company": "The Boring Company",
+            "start": "2016-12-17",
             "end": null
           },
           {
             "company": "Tesla",
             "start": "2004-04-23",
-            "end": null
-          },
-          {
-            "company": "Department of Government Efficiency",
-            "start": "2025-01-20",
-            "end": "2025-05-30"
-          },
-          {
-            "company": "The Boring Company",
-            "start": "2016-12-17",
             "end": null
           },
           {
@@ -130,8 +130,8 @@
         "birthPlace": "Milperra",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/2018-05-16-cebit-robyn-m-denholm-portrait.jpg",
         "occupations": [
-          "entrepreneur",
-          "businessperson"
+          "businessperson",
+          "entrepreneur"
         ],
         "education": [
           "University of Sydney",
@@ -139,6 +139,21 @@
           "University of New South Wales"
         ],
         "employers": [
+          {
+            "company": "Tesla",
+            "start": "2014-01-01",
+            "end": null
+          },
+          {
+            "company": "Arthur Andersen",
+            "start": "1984-12-01",
+            "end": "1989-08-01"
+          },
+          {
+            "company": "ABB Group",
+            "start": "2016-04-01",
+            "end": "2017-04-01"
+          },
           {
             "company": "Toyota Australia",
             "start": "1989-01-01",
@@ -158,21 +173,6 @@
             "company": "Echelon Corporation",
             "start": "2008-01-01",
             "end": "2013-01-01"
-          },
-          {
-            "company": "Tesla",
-            "start": "2014-01-01",
-            "end": null
-          },
-          {
-            "company": "Arthur Andersen",
-            "start": "1984-12-01",
-            "end": "1989-08-01"
-          },
-          {
-            "company": "ABB Group",
-            "start": "2016-04-01",
-            "end": "2017-04-01"
           },
           {
             "company": "Sun Microsystems",
@@ -326,8 +326,8 @@
         "birthPlace": "Milperra",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/2018-05-16-cebit-robyn-m-denholm-portrait.jpg",
         "occupations": [
-          "entrepreneur",
-          "businessperson"
+          "businessperson",
+          "entrepreneur"
         ],
         "education": [
           "University of Sydney",
@@ -335,6 +335,21 @@
           "University of New South Wales"
         ],
         "employers": [
+          {
+            "company": "Tesla",
+            "start": "2014-01-01",
+            "end": null
+          },
+          {
+            "company": "Arthur Andersen",
+            "start": "1984-12-01",
+            "end": "1989-08-01"
+          },
+          {
+            "company": "ABB Group",
+            "start": "2016-04-01",
+            "end": "2017-04-01"
+          },
           {
             "company": "Toyota Australia",
             "start": "1989-01-01",
@@ -354,21 +369,6 @@
             "company": "Echelon Corporation",
             "start": "2008-01-01",
             "end": "2013-01-01"
-          },
-          {
-            "company": "Tesla",
-            "start": "2014-01-01",
-            "end": null
-          },
-          {
-            "company": "Arthur Andersen",
-            "start": "1984-12-01",
-            "end": "1989-08-01"
-          },
-          {
-            "company": "ABB Group",
-            "start": "2016-04-01",
-            "end": "2017-04-01"
           },
           {
             "company": "Sun Microsystems",
@@ -464,28 +464,38 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Elon%20Musk%20%2854816836217%29%20%28cropped%202%29%20%28b%29.jpg",
         "occupations": [
           "financier",
-          "programmer",
-          "philanthropist",
           "investor",
-          "dub actor",
           "technology entrepreneur",
+          "programmer",
+          "dub actor",
+          "philanthropist",
           "civil servant",
           "entrepreneur",
           "engineer",
           "politician"
         ],
         "education": [
+          "University of Pretoria",
           "Bryanston High School",
           "Waterkloof House Preparatory School",
           "Pretoria Boys High School",
-          "University of Pretoria",
           "University of Pennsylvania",
-          "Smith School of Business",
+          "Stanford University",
           "Queen's University",
           "The Wharton School",
-          "Stanford University"
+          "Smith School of Business"
         ],
         "employers": [
+          {
+            "company": "Department of Government Efficiency",
+            "start": "2025-01-20",
+            "end": "2025-05-30"
+          },
+          {
+            "company": "Neuralink",
+            "start": "2016-07-01",
+            "end": null
+          },
           {
             "company": "SolarCity",
             "start": null,
@@ -497,23 +507,13 @@
             "end": "2019-01-01"
           },
           {
-            "company": "Neuralink",
-            "start": "2016-07-01",
+            "company": "The Boring Company",
+            "start": "2016-12-17",
             "end": null
           },
           {
             "company": "Tesla",
             "start": "2004-04-23",
-            "end": null
-          },
-          {
-            "company": "Department of Government Efficiency",
-            "start": "2025-01-20",
-            "end": "2025-05-30"
-          },
-          {
-            "company": "The Boring Company",
-            "start": "2016-12-17",
             "end": null
           },
           {
@@ -582,8 +582,8 @@
           "aircraft pilot",
           "entrepreneur",
           "computer scientist",
-          "actor",
-          "businessperson"
+          "businessperson",
+          "actor"
         ],
         "education": [
           "University of Chicago",
@@ -710,8 +710,8 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/James%20Murdoch%202008-%20NRKbeta%20%28cropped%29.jpg",
         "occupations": [
           "karateka",
-          "publisher",
-          "businessperson"
+          "businessperson",
+          "publisher"
         ],
         "education": [
           "Horace Mann School",
@@ -746,8 +746,8 @@
         "birthPlace": "Berkeley",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Martin%20Eberhard%20%28cropped%29.jpg",
         "occupations": [
-          "engineer",
-          "entrepreneur"
+          "entrepreneur",
+          "engineer"
         ],
         "education": [
           "York Community High School",

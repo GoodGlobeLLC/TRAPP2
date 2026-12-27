@@ -1,6 +1,6 @@
 {
   "ticker": "PANW",
-  "fetchedAt": "2026-12-20T12:07:38.083031Z",
+  "fetchedAt": "2026-12-27T13:30:16.372468Z",
   "people": [
     {
       "qid": "Q7034852",
@@ -17,18 +17,13 @@
           "scientist"
         ],
         "education": [
+          "Boston College",
+          "Northeastern University",
           "The Air Force School",
           "Indian Institute of Technology (BHU) Varanasi",
-          "Banaras Hindu University",
-          "Boston College",
-          "Northeastern University"
+          "Banaras Hindu University"
         ],
         "employers": [
-          {
-            "company": "Google",
-            "start": null,
-            "end": null
-          },
           {
             "company": "Palo Alto Networks",
             "start": null,
@@ -36,6 +31,11 @@
           },
           {
             "company": "SoftBank Mobile",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Google",
             "start": null,
             "end": null
           }

@@ -1,6 +1,6 @@
 {
   "ticker": "V",
-  "fetchedAt": "2026-12-20T12:07:38.090323Z",
+  "fetchedAt": "2026-12-27T13:30:16.395698Z",
   "people": [
     {
       "qid": "Q114837486",
@@ -222,8 +222,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "accountant",
           "manager",
+          "accountant",
           "business executive"
         ],
         "education": [],
@@ -276,8 +276,8 @@
         "birthPlace": "Barcelona",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ramon%20Laguarta.jpg",
         "occupations": [
-          "businessperson",
           "chairperson",
+          "businessperson",
           "chief executive officer"
         ],
         "education": [
@@ -288,6 +288,11 @@
         ],
         "employers": [
           {
+            "company": "Chupa Chups",
+            "start": null,
+            "end": "1996-01-01"
+          },
+          {
             "company": "PepsiCo",
             "start": "1996-01-01",
             "end": null
@@ -296,11 +301,6 @@
             "company": "SEAT",
             "start": null,
             "end": null
-          },
-          {
-            "company": "Chupa Chups",
-            "start": null,
-            "end": "1996-01-01"
           }
         ],
         "positions": [
@@ -465,6 +465,11 @@
         ],
         "employers": [
           {
+            "company": "Nestl\u00e9",
+            "start": "1984-01-01",
+            "end": "1995-01-01"
+          },
+          {
             "company": "PepsiCo",
             "start": "1982-01-01",
             "end": "1984-01-01"
@@ -483,11 +488,6 @@
             "company": "Campbell's",
             "start": "2003-04-01",
             "end": "2018-05-01"
-          },
-          {
-            "company": "Nestl\u00e9",
-            "start": "1984-01-01",
-            "end": "1995-01-01"
           }
         ],
         "positions": [

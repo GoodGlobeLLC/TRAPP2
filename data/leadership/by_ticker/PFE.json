@@ -1,6 +1,6 @@
 {
   "ticker": "PFE",
-  "fetchedAt": "2026-12-20T12:07:38.083411Z",
+  "fetchedAt": "2026-12-27T13:30:16.374089Z",
   "people": [
     {
       "qid": "Q63400080",
@@ -14,9 +14,9 @@
         "birthPlace": "Thessaloniki",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Albert%20Bourla.jpg",
         "occupations": [
+          "executive",
           "business executive",
           "pharmacologist",
-          "executive",
           "veterinarian",
           "entrepreneur"
         ],
@@ -69,10 +69,10 @@
         "birthPlace": "Boston",
         "image": null,
         "occupations": [
-          "university teacher",
-          "biochemist",
           "researcher",
+          "biochemist",
           "molecular geneticist",
+          "university teacher",
           "physician"
         ],
         "education": [
@@ -113,8 +113,8 @@
           "businessperson"
         ],
         "education": [
-          "Harvard Business School",
           "Occidental College",
+          "Harvard Business School",
           "Harvard University"
         ],
         "employers": [],
@@ -171,16 +171,6 @@
         ],
         "employers": [
           {
-            "company": "Bristol-Myers Squibb",
-            "start": null,
-            "end": null
-          },
-          {
-            "company": "Gates Foundation",
-            "start": null,
-            "end": null
-          },
-          {
             "company": "Genentech",
             "start": null,
             "end": null
@@ -192,6 +182,16 @@
           },
           {
             "company": "University of California, San Francisco",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Bristol-Myers Squibb",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Gates Foundation",
             "start": null,
             "end": null
           }
@@ -212,9 +212,9 @@
         "image": null,
         "occupations": [],
         "education": [
+          "University of Chicago",
           "Booth School of Business",
-          "Knox College",
-          "University of Chicago"
+          "Knox College"
         ],
         "employers": [],
         "positions": [
@@ -244,8 +244,8 @@
         ],
         "education": [
           "Washington University in St. Louis",
-          "Washington University School of Medicine",
           "Columbia University",
+          "Washington University School of Medicine",
           "Princeton University"
         ],
         "employers": [
@@ -275,14 +275,14 @@
         "birthPlace": "Hyderabad",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Adobe%20CEO%20Shantanu%20Narayen.jpg",
         "occupations": [
-          "computer scientist",
-          "businessperson"
+          "businessperson",
+          "computer scientist"
         ],
         "education": [
+          "University of California, Berkeley",
           "Haas School of Business",
           "Osmania University",
           "Bowling Green State University",
-          "University of California, Berkeley",
           "North-Eastern Hill University"
         ],
         "employers": [],
@@ -319,9 +319,9 @@
           "university teacher"
         ],
         "education": [
+          "Horace Greeley High School",
           "Georgetown University",
-          "University of Rochester",
-          "Horace Greeley High School"
+          "University of Rochester"
         ],
         "employers": [
           {
@@ -369,9 +369,9 @@
         "birthPlace": "Thessaloniki",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Albert%20Bourla.jpg",
         "occupations": [
+          "executive",
           "business executive",
           "pharmacologist",
-          "executive",
           "veterinarian",
           "entrepreneur"
         ],
@@ -428,8 +428,8 @@
         "birthPlace": "East Brunswick",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Scott%20Gottlieb%20official%20portrait.jpg",
         "occupations": [
-          "politician",
-          "physician"
+          "physician",
+          "politician"
         ],
         "education": [
           "Icahn School of Medicine at Mount Sinai",
@@ -474,8 +474,8 @@
         "birthPlace": "London",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Macri%20%26%20Quincey%20Davos%202018%2001%20%28cropped%29.jpg",
         "occupations": [
-          "chief executive officer",
-          "businessperson"
+          "businessperson",
+          "chief executive officer"
         ],
         "education": [
           "King Edward's School",
@@ -510,8 +510,8 @@
         "birthPlace": "Ludwigsburg",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Carl%20Frederick%20Erhart%20%281821-1891%29%20portrait.jpg",
         "occupations": [
-          "businessperson",
-          "chemist"
+          "chemist",
+          "businessperson"
         ],
         "education": [],
         "employers": [

@@ -1,6 +1,6 @@
 {
   "ticker": "WM",
-  "fetchedAt": "2026-12-20T12:07:38.091654Z",
+  "fetchedAt": "2026-12-27T13:30:16.399227Z",
   "people": [
     {
       "qid": "Q7608947",
@@ -36,16 +36,16 @@
         "birthPlace": "London",
         "image": null,
         "occupations": [
-          "chief executive officer",
           "businessperson",
-          "investment banker",
-          "entrepreneur"
+          "entrepreneur",
+          "chief executive officer",
+          "investment banker"
         ],
         "education": [
-          "Phillips Exeter Academy",
           "Harvard Business School",
-          "Harvard University",
-          "Harvard College"
+          "Phillips Exeter Academy",
+          "Harvard College",
+          "Harvard University"
         ],
         "employers": [
           {
