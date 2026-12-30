@@ -1,6 +1,6 @@
 {
   "_schema": "valuatio-signals-v1",
-  "updatedAt": "2026-12-30T20:07:59.116907Z",
+  "updatedAt": "2026-12-30T21:33:19.872286Z",
   "tickerCount": 22,
   "signals": {
     "macro": {
@@ -14,34 +14,34 @@
       }
     },
     "liquidity": {
-      "raw": -0.036415680361838405,
+      "raw": -0.026234359006658586,
       "confidence": 1.0,
       "tier": "LIVE",
       "note": {
-        "t10y2y": 0.19,
-        "hy_spread": 3.52,
-        "hy_spread_z": 1.41,
+        "t10y2y": 0.22,
+        "hy_spread": 3.51,
+        "hy_spread_z": 1.38,
         "hyg_minus_lqd_1m": 0.0074
       }
     },
     "volatility": {
-      "raw": 0.785625,
+      "raw": 0.778125,
       "confidence": 1.0,
       "tier": "LIVE",
       "note": {
-        "vix_level": 15.43,
-        "vix9d_over_vix": 0.8477
+        "vix_level": 15.55,
+        "vix9d_over_vix": 0.8412
       }
     },
     "valuation": {
-      "raw": -0.14687683745305652,
+      "raw": -0.14927683745305653,
       "confidence": 0.85,
       "tier": "LIVE",
       "note": {
         "spy_pe": 22.34,
         "earnings_yield": 0.0448,
-        "real_10y": 0.0131,
-        "fed_model_spread": 0.0317
+        "real_10y": 0.0134,
+        "fed_model_spread": 0.0314
       }
     },
     "trend": {
